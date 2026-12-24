@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b50">
+  <title>Ucess Academy | Student Portal</title>
+
+  <link rel="stylesheet" href="index.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body class="body-pass">
+
+  <main class="auth-shell">
+
+    <header class="auth-header">
+      <p class="eyebrow">Junior Secondary School Exams Preparation</p>
+      <h1>Ucess Education Forum</h1>
+      <p class="subtitle">
+        Welcome to your student learning portal.
+      </p>
+    </header>
+
+    <section class="auth-panel">
+
+      <div class="auth-tabs">
+
+        <button type="button" id="loginTab" class="btn-primary">
+          Log In
+        </button>
+
+        <button type="button" id="signupTab" class="btn-primary"
+          style="background:var(--navy);color:var(--white);">
+          Sign Up
+        </button>
+
+      </div>
+
+      <!-- LOGIN FORM -->
+
+      <form id="loginForm">
+
+        <label for="loginEmail">Email Address</label>
+
+        <div class="input-row">
+          <input
+            type="email"
+            id="loginEmail"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <br>
+
+        <label for="loginPassword">Password</label>
+
+        <div class="input-row">
+          <input
+            type="password"
+            id="loginPassword"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          >
+
+          <button
+            type="button"
+            class="btn-ghost"
+            onclick="togglePassword('loginPassword', this)"
+          >
+            Show
+          </button>
+        </div>
+
+        <p id="loginError" class="error-msg"
+          role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="btn-primary">
+          Log In
+        </button>
+
+      </form>
+
+
+      <!-- SIGN UP FORM -->
+
+      <form id="signupForm" hidden>
+
+        <label for="studentName">Full Name</label>
+
+        <div class="input-row">
+          <input
+            type="text"
+            id="studentName"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <br>
+
+        <label for="studentClass">Select Your Class</label>
+
+        <div class="input-row">
+
+          <select
+            id="studentClass"
+            required
+            style="flex:1;padding:12px 14px;border:none;outline:none;background:white;color:var(--navy);font-size:1rem;"
+          >
+
+            <option value="">Choose Class</option>
+            <option value="JSS 1">JSS 1</option>
+            <option value="JSS 2">JSS 2</option>
+            <option value="JSS 3">JSS 3</option>
+
+          </select>
+
+        </div>
+
+        <br>
+
+        <label for="signupEmail">Email Address</label>
+
+        <div class="input-row">
+          <input
+            type="email"
+            id="signupEmail"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <br>
+
+        <label for="signupPassword">Create Password</label>
+
+        <div class="input-row">
+
+          <input
+            type="password"
+            id="signupPassword"
+            placeholder="Create password"
+            autocomplete="new-password"
+            required
+          >
+
+          <button
+            type="button"
+            class="btn-ghost"
+            onclick="togglePassword('signupPassword', this)"
+          >
+            Show
+          </button>
+
+        </div>
+
+        <br>
+
+        <label for="confirmPassword">Confirm Password</label>
+
+        <div class="input-row">
+          <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Confirm password"
+            autocomplete="new-password"
+            required
+          >
+        </div>
+
+        <p id="signupError" class="error-msg"
+          role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="btn-primary">
+          Create Account
+        </button>
+
+      </form>
+
+    </section>
+
+
+    <!-- APP DOWNLOAD -->
+
+    <section class="download-box" aria-label="Mobile App Download">
+
+      <span>Prefer the Android app?</span>
+
+      <a
+        href="Robson%20Edutech_1.0%20(3).apk"
+        download="Robson_App.apk"
+        class="download-link"
+      >
+        Download Robson App (.APK)
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- FIREBASE -->
+
+  <script type="module">
+
+    import { initializeApp }
+    from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
+
+    import {
+      getAuth,
+      createUserWithEmailAndPassword,
+      signInWithEmailAndPassword,
+      updateProfile
+    }
+    from "https://www.gstatic.com/firebasejs/12.7.0/firebase-auth.js";
+
+    import {
+      getFirestore,
+      doc,
+      setDoc,
+      serverTimestamp
+    }
+    from "https://www.gstatic.com/firebasejs/12.7.0/firebase-firestore.js";
+
+
+    // FIREBASE CONFIGURATION
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDz6Ev-ZimZd5vE5ENGisUWDJL0PYv29i0",
+      authDomain: "ucess-academy.firebaseapp.com",
+      projectId: "ucess-academy",
+      storageBucket: "ucess-academy.firebasestorage.app",
+      messagingSenderId: "766914297151",
+      appId: "1:766914297151:web:c3415c5070ec726f25a78a",
+      measurementId: "G-5Q5QBHGVHR"
+    };
+
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+
+    // ELEMENTS
+
+    const loginTab = document.getElementById("loginTab");
+    const signupTab = document.getElementById("signupTab");
+
+    const loginForm = document.getElementById("loginForm");
+    const signupForm = document.getElementById("signupForm");
+
+
+    // SWITCH BETWEEN LOGIN AND SIGNUP
+
+    function showLogin() {
+
+      loginForm.hidden = false;
+      signupForm.hidden = true;
+
+      loginTab.style.background = "var(--gold)";
+      loginTab.style.color = "var(--navy-dark)";
+
+      signupTab.style.background = "var(--navy)";
+      signupTab.style.color = "var(--white)";
+
+      document.getElementById("loginError").textContent = "";
+      document.getElementById("signupError").textContent = "";
+
+    }
+
+
+    function showSignup() {
+
+      signupForm.hidden = false;
+      loginForm.hidden = true;
+
+      signupTab.style.background = "var(--gold)";
+      signupTab.style.color = "var(--navy-dark)";
+
+      loginTab.style.background = "var(--navy)";
+      loginTab.style.color = "var(--white)";
+
+      document.getElementById("loginError").textContent = "";
+      document.getElementById("signupError").textContent = "";
+
+    }
+
+
+    loginTab.addEventListener("click", showLogin);
+    signupTab.addEventListener("click", showSignup);
+
+
+    // SHOW / HIDE PASSWORD
+
+    window.togglePassword = function(id, button) {
+
+      const input = document.getElementById(id);
+
+      if (input.type === "password") {
+
+        input.type = "text";
+        button.textContent = "Hide";
+
+      } else {
+
+        input.type = "password";
+        button.textContent = "Show";
+
+      }
+
+    };
+
+
+    // STUDENT REGISTRATION
+
+    signupForm.addEventListener("submit", async (event) => {
+
+      event.preventDefault();
+
+      const name =
+        document.getElementById("studentName").value.trim();
+
+      const studentClass =
+        document.getElementById("studentClass").value;
+
+      const email =
+        document.getElementById("signupEmail").value.trim();
+
+      const password =
+        document.getElementById("signupPassword").value;
+
+      const confirm =
+        document.getElementById("confirmPassword").value;
+
+      const error =
+        document.getElementById("signupError");
+
+      const button =
+        signupForm.querySelector("button[type='submit']");
+
+
+      error.style.color = "var(--danger)";
+      error.textContent = "";
+
+
+      if (!name) {
+        error.textContent = "Please enter your full name.";
+        return;
+      }
+
+
+      if (!studentClass) {
+        error.textContent = "Please select your class.";
+        return;
+      }
+
+
+      if (password.length < 6) {
+        error.textContent = "Password must be at least 6 characters.";
+        return;
+      }
+
+
+      if (password !== confirm) {
+        error.textContent = "Passwords do not match.";
+        return;
+      }
+
+
+      button.disabled = true;
+      button.textContent = "Creating Account...";
+
+
+      try {
+
+        // CREATE FIREBASE AUTHENTICATION ACCOUNT
+
+        const result = await createUserWithEmailAndPassword(
+          auth,
+          email,
+          password
+        );
+
+        const user = result.user;
+
+
+        // SAVE STUDENT NAME IN FIREBASE AUTHENTICATION
+
+        await updateProfile(user, {
+          displayName: name
+        });
+
+
+        // SAVE STUDENT PROFILE IN FIRESTORE
+
+        await setDoc(doc(db, "students", user.uid), {
+
+          uid: user.uid,
+
+          fullName: name,
+
+          email: email,
+
+          classLevel: studentClass.replace(/\s/g, ""),
+
+          studentId: "PENDING",
+
+          accountStatus: "active",
+
+          createdAt: serverTimestamp()
+
+        });
+
+
+        // SUCCESSFUL REGISTRATION
+
+        window.location.replace("dashboard.html");
+
+
+      } catch (err) {
+
+        console.error("Registration error:", err);
+
+        error.textContent = err.message;
+
+      } finally {
+
+        button.disabled = false;
+        button.textContent = "Create Account";
+
+      }
+
+    });
+
+
+    // STUDENT LOGIN
+
+    loginForm.addEventListener("submit", async (event) => {
+
+      event.preventDefault();
+
+      const email =
+        document.getElementById("loginEmail").value.trim();
+
+      const password =
+        document.getElementById("loginPassword").value;
+
+      const error =
+        document.getElementById("loginError");
+
+      const button =
+        loginForm.querySelector("button[type='submit']");
+
+
+      error.style.color = "var(--danger)";
+      error.textContent = "";
+
+      button.disabled = true;
+      button.textContent = "Logging In...";
+
+
+      try {
+
+        // VERIFY FIREBASE LOGIN
+
+        await signInWithEmailAndPassword(
+          auth,
+          email,
+          password
+        );
+
+
+        // SUCCESSFUL LOGIN
+
+        window.location.replace("dashboard.html");
+
+
+      } catch (err) {
+
+        console.error("Login error:", err);
+
+        error.textContent = "Login failed: " + err.message;
+
+      } finally {
+
+        button.disabled = false;
+        button.textContent = "Log In";
+
+      }
+
+    });
+
+
+    // SERVICE WORKER
+
+    if ("serviceWorker" in navigator) {
+
+      window.addEventListener("load", () => {
+
+        navigator.serviceWorker.register("sw.js")
+          .catch(error => console.log(error));
+
+      });
+
+    }
+
+  </script>
+
+</body>
+</html>
