@@ -1,0 +1,2176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b50">
+
+<title>JSS 3 Integrated Science | UCess Academy</title>
+
+<style>
+:root {
+  --navy:#102b50;
+  --dark:#091a33;
+  --gold:#f4b400;
+  --bg:#f3f6fa;
+  --white:#ffffff;
+  --text:#263445;
+  --muted:#66758a;
+  --border:#e0e6ee;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
+}
+
+header {
+  background:var(--navy);
+  color:var(--white);
+  text-align:center;
+  padding:25px 18px;
+}
+
+.brand {
+  color:var(--gold);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:8px;
+}
+
+header h1 {
+  font-size:23px;
+  line-height:1.4;
+}
+
+header p {
+  font-size:13px;
+  color:#dbe5f2;
+  margin-top:6px;
+}
+
+.container {
+  max-width:850px;
+  margin:auto;
+  padding:18px 13px 50px;
+}
+
+.intro {
+  background:var(--white);
+  padding:17px;
+  border-radius:12px;
+  margin-bottom:18px;
+  border-left:4px solid var(--gold);
+}
+
+.intro h2 {
+  color:var(--navy);
+  font-size:18px;
+  margin-bottom:7px;
+}
+
+.intro p {
+  font-size:14px;
+}
+
+.toc {
+  background:var(--white);
+  padding:17px;
+  border-radius:12px;
+  margin-bottom:20px;
+}
+
+.toc h2 {
+  color:var(--navy);
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+.toc ul {
+  padding-left:20px;
+}
+
+.toc li {
+  margin:5px 0;
+  font-size:14px;
+}
+
+.toc a {
+  color:var(--navy);
+  text-decoration:none;
+}
+
+.toc a:hover {
+  color:#b78100;
+  text-decoration:underline;
+}
+
+.term {
+  background:var(--navy);
+  color:var(--white);
+  border-radius:9px;
+  padding:13px 15px;
+  margin:25px 0 13px;
+  font-size:17px;
+  font-weight:bold;
+}
+
+.unit {
+  background:var(--white);
+  border-radius:11px;
+  padding:17px;
+  margin-bottom:16px;
+  border:1px solid var(--border);
+  scroll-margin-top:15px;
+}
+
+.unit h2 {
+  color:var(--navy);
+  font-size:19px;
+  border-bottom:2px solid var(--gold);
+  padding-bottom:8px;
+  margin-bottom:12px;
+}
+
+.unit h3 {
+  color:var(--navy);
+  font-size:16px;
+  margin:19px 0 7px;
+}
+
+p {
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+ul, ol {
+  padding-left:22px;
+  margin:7px 0 13px;
+}
+
+li {
+  font-size:14px;
+  margin-bottom:5px;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  margin:12px 0 16px;
+  font-size:13px;
+}
+
+th, td {
+  border:1px solid var(--border);
+  padding:9px;
+  text-align:left;
+  vertical-align:top;
+}
+
+th {
+  background:#eaf0f7;
+  color:var(--navy);
+}
+
+.note {
+  background:#edf4fb;
+  border-left:4px solid var(--navy);
+  padding:12px;
+  border-radius:6px;
+  margin:13px 0;
+  font-size:14px;
+}
+
+footer {
+  background:var(--dark);
+  color:#dbe5f2;
+  text-align:center;
+  padding:20px 12px;
+  font-size:13px;
+}
+
+footer strong {
+  color:var(--gold);
+}
+
+.top {
+  position:fixed;
+  right:15px;
+  bottom:18px;
+  background:var(--gold);
+  color:var(--dark);
+  padding:9px 14px;
+  border-radius:25px;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+  box-shadow:0 3px 10px rgba(0,0,0,.18);
+}
+
+@media(min-width:600px) {
+  .container {
+    padding:25px 18px 55px;
+  }
+
+  header h1 {
+    font-size:27px;
+  }
+
+  .unit {
+    padding:22px;
+  }
+}
+
+@media print {
+  .top {
+    display:none;
+  }
+
+  body {
+    background:white;
+  }
+
+  .unit {
+    break-inside:avoid;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header id="top">
+  <div class="brand">UCESS ACADEMY</div>
+  <h1>JSS 3 Integrated Science</h1>
+  <p>Science and the Environment • Energy • Living Things • Technology</p>
+  <p>Great minds. Different fields. One Academy.</p>
+</header>
+
+<div class="container">
+
+<div class="intro">
+  <h2>Welcome to JSS 3 Integrated Science</h2>
+  <p>Integrated Science helps us understand the natural world, living organisms, energy, the environment and the technology we use every day. These notes are prepared from the JSS 3 Integrated Science teaching syllabus supplied for this course.</p>
+  <p>Study each unit carefully, practise the examples and complete the revision questions to strengthen your understanding.</p>
+</div>
+
+<div class="toc">
+  <h2>Contents</h2>
+  <ul>
+    <li><a href="#theme1">Theme 1: Science and the Environment</a>
+      <ul>
+        <li><a href="#unit1">Symbols and Formulae for Common Compounds</a></li>
+        <li><a href="#unit2">Physical and Chemical Changes</a></li>
+      </ul>
+    </li>
+    <li><a href="#theme2">Theme 2: Reproduction in Plants and Animals</a>
+      <ul>
+        <li><a href="#unit3">Sexual Reproduction in a Flowering Plant</a></li>
+        <li><a href="#unit4">Dispersal of Fruits and Seeds</a></li>
+        <li><a href="#unit5">Germination of Seeds</a></li>
+      </ul>
+    </li>
+    <li><a href="#theme3">Theme 3: Chemical Reactions</a>
+      <ul>
+        <li><a href="#unit6">Hydrogen</a></li>
+        <li><a href="#unit7">Simple Reactivity Series of Metals</a></li>
+        <li><a href="#unit8">Simple Balanced Chemical Equations</a></li>
+      </ul>
+    </li>
+    <li><a href="#theme4">Theme 4: Energy</a>
+      <ul>
+        <li><a href="#unit9">Light Energy and Our Sight</a></li>
+        <li><a href="#unit10">Images and Refraction of Light</a></li>
+        <li><a href="#unit11">Structure of the Eye</a></li>
+        <li><a href="#unit12">Sound and Hearing</a></li>
+        <li><a href="#unit13">Force, Work, Energy and Power</a></li>
+      </ul>
+    </li>
+    <li><a href="#theme5">Theme 5: Living Things and Their Ecosystems</a>
+      <ul>
+        <li><a href="#unit14">Food Chains and Food Webs</a></li>
+        <li><a href="#unit15">Carbon Cycle</a></li>
+        <li><a href="#unit16">Interdependence in the School Garden</a></li>
+        <li><a href="#unit17">Human Activities on the Environment</a></li>
+        <li><a href="#unit18">Biotic and Abiotic Factors</a></li>
+      </ul>
+    </li>
+    <li><a href="#theme6">Theme 6: Electricity and Its Application at Home</a>
+      <ul>
+        <li><a href="#unit19">Electrical Circuits</a></li>
+        <li><a href="#unit20">Resistors in Series and Parallel</a></li>
+        <li><a href="#unit21">Household Wiring and Safety Devices</a></li>
+      </ul>
+    </li>
+    <li><a href="#theme7">Theme 7: Forces at Work</a>
+      <ul>
+        <li><a href="#unit22">Lever and Turning Forces</a></li>
+        <li><a href="#unit23">Pressure</a></li>
+        <li><a href="#unit24">Energy, Work and Power</a></li>
+      </ul>
+    </li>
+    <li><a href="#theme8">Theme 8: Magnetism</a>
+      <ul>
+        <li><a href="#unit25">Magnets and Magnetic Fields</a></li>
+        <li><a href="#unit26">Properties and Making of Magnets</a></li>
+      </ul>
+    </li>
+    <li><a href="#theme9">Theme 9: Calculations on Simple Machines</a></li>
+    <li><a href="#theme10">Theme 10: Sexual and Reproductive Health</a>
+      <ul>
+        <li><a href="#unit28">Prenatal and Antenatal Services</a></li>
+        <li><a href="#unit29">Gender-Based Violence</a></li>
+        <li><a href="#unit30">Sexual Harassment and Assault</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+<!-- THEME 1 -->
+
+<div class="term" id="theme1">THEME 1: SCIENCE AND THE ENVIRONMENT</div>
+
+<div class="unit" id="unit1">
+<h2>Unit 1: Symbols and Formulae for Common Compounds</h2>
+
+<h3>1. Meaning of a Chemical Symbol</h3>
+<p>A chemical symbol is a short way of representing an element. Each element has its own symbol, usually consisting of one or two letters.</p>
+<p>The first letter is always written in capital form, while the second letter, where present, is written in lowercase.</p>
+
+<table>
+<tr><th>Element</th><th>Symbol</th></tr>
+<tr><td>Hydrogen</td><td>H</td></tr>
+<tr><td>Helium</td><td>He</td></tr>
+<tr><td>Lithium</td><td>Li</td></tr>
+<tr><td>Beryllium</td><td>Be</td></tr>
+<tr><td>Boron</td><td>B</td></tr>
+<tr><td>Carbon</td><td>C</td></tr>
+<tr><td>Nitrogen</td><td>N</td></tr>
+<tr><td>Oxygen</td><td>O</td></tr>
+<tr><td>Fluorine</td><td>F</td></tr>
+<tr><td>Neon</td><td>Ne</td></tr>
+<tr><td>Sodium</td><td>Na</td></tr>
+<tr><td>Magnesium</td><td>Mg</td></tr>
+<tr><td>Aluminium</td><td>Al</td></tr>
+<tr><td>Silicon</td><td>Si</td></tr>
+<tr><td>Phosphorus</td><td>P</td></tr>
+<tr><td>Sulphur</td><td>S</td></tr>
+<tr><td>Chlorine</td><td>Cl</td></tr>
+<tr><td>Argon</td><td>Ar</td></tr>
+<tr><td>Potassium</td><td>K</td></tr>
+<tr><td>Calcium</td><td>Ca</td></tr>
+</table>
+
+<h3>2. Symbols of Other Common Elements</h3>
+<table>
+<tr><th>Element</th><th>Symbol</th></tr>
+<tr><td>Iron</td><td>Fe</td></tr>
+<tr><td>Copper</td><td>Cu</td></tr>
+<tr><td>Zinc</td><td>Zn</td></tr>
+<tr><td>Silver</td><td>Ag</td></tr>
+<tr><td>Gold</td><td>Au</td></tr>
+<tr><td>Lead</td><td>Pb</td></tr>
+<tr><td>Mercury</td><td>Hg</td></tr>
+<tr><td>Tin</td><td>Sn</td></tr>
+</table>
+
+<h3>3. Meaning of a Chemical Formula</h3>
+<p>A chemical formula is a combination of chemical symbols and numbers used to represent a substance. It shows the elements present and the number or simplest ratio of their atoms.</p>
+
+<p>Examples:</p>
+<ul>
+<li>H₂O – water</li>
+<li>CO₂ – carbon dioxide</li>
+<li>NaCl – sodium chloride (common salt)</li>
+<li>NH₃ – ammonia</li>
+<li>HCl – hydrogen chloride</li>
+<li>CaCO₃ – calcium carbonate</li>
+</ul>
+
+<h3>4. Types of Chemical Formulae</h3>
+<ul>
+<li><b>Empirical formula:</b> Shows the simplest whole-number ratio of atoms in a compound. Example: CH₂O for glucose.</li>
+<li><b>Molecular formula:</b> Shows the actual number of each type of atom in a molecule. Example: C₆H₁₂O₆ for glucose.</li>
+<li><b>Structural formula:</b> Shows how atoms are arranged and joined together in a molecule.</li>
+</ul>
+
+<h3>5. Valency</h3>
+<p>Valency is the combining capacity of an atom or group of atoms when forming a compound. It helps us determine how elements combine.</p>
+
+<table>
+<tr><th>Element or Ion</th><th>Symbol</th><th>Common Valency</th></tr>
+<tr><td>Hydrogen</td><td>H</td><td>1</td></tr>
+<tr><td>Sodium</td><td>Na</td><td>1</td></tr>
+<tr><td>Chlorine</td><td>Cl</td><td>1</td></tr>
+<tr><td>Oxygen</td><td>O</td><td>2</td></tr>
+<tr><td>Magnesium</td><td>Mg</td><td>2</td></tr>
+<tr><td>Calcium</td><td>Ca</td><td>2</td></tr>
+<tr><td>Aluminium</td><td>Al</td><td>3</td></tr>
+<tr><td>Carbon</td><td>C</td><td>4</td></tr>
+</table>
+
+<h3>6. Radicals</h3>
+<p>A radical, in introductory chemistry, is a group of atoms that acts as a unit in a compound. Many such groups are called polyatomic ions.</p>
+
+<table>
+<tr><th>Radical</th><th>Formula</th><th>Valency</th></tr>
+<tr><td>Hydroxide</td><td>OH</td><td>1</td></tr>
+<tr><td>Nitrate</td><td>NO₃</td><td>1</td></tr>
+<tr><td>Sulphate</td><td>SO₄</td><td>2</td></tr>
+<tr><td>Carbonate</td><td>CO₃</td><td>2</td></tr>
+<tr><td>Ammonium</td><td>NH₄</td><td>1</td></tr>
+<tr><td>Phosphate</td><td>PO₄</td><td>3</td></tr>
+</table>
+
+<h3>7. Writing Chemical Formulae Using Valency</h3>
+<p>To write a simple chemical formula, write the symbols of the elements or ions, place their valencies and exchange the valencies as subscripts. Reduce the numbers to the simplest whole-number ratio where possible.</p>
+
+<p><b>Example 1: Magnesium chloride</b></p>
+<ul>
+<li>Magnesium: Mg, valency 2</li>
+<li>Chlorine: Cl, valency 1</li>
+<li>Exchange the valencies: MgCl₂</li>
+</ul>
+
+<p><b>Example 2: Aluminium oxide</b></p>
+<ul>
+<li>Aluminium: Al, valency 3</li>
+<li>Oxygen: O, valency 2</li>
+<li>Formula: Al₂O₃</li>
+</ul>
+
+<p><b>Example 3: Calcium hydroxide</b></p>
+<ul>
+<li>Calcium: Ca, valency 2</li>
+<li>Hydroxide: OH, valency 1</li>
+<li>Formula: Ca(OH)₂</li>
+</ul>
+
+<div class="note"><b>Remember:</b> Brackets are used around a radical when more than one of that radical is needed in a formula.</div>
+
+</div>
+
+<div class="unit" id="unit2">
+<h2>Unit 2: Physical and Chemical Changes</h2>
+
+<h3>1. Physical Change</h3>
+<p>A physical change is a change in which the form, size or state of a substance changes without producing a new substance.</p>
+
+<p>Examples include:</p>
+<ul>
+<li>Melting of ice.</li>
+<li>Freezing of water.</li>
+<li>Cutting paper.</li>
+<li>Dissolving sugar in water.</li>
+<li>Breaking a piece of chalk.</li>
+</ul>
+
+<h3>2. Chemical Change</h3>
+<p>A chemical change is a change in which one or more new substances are formed with properties different from the original substances.</p>
+
+<p>Examples include:</p>
+<ul>
+<li>Rusting of iron.</li>
+<li>Burning of wood.</li>
+<li>Cooking an egg.</li>
+<li>Digestion of food.</li>
+<li>Rotting of fruits.</li>
+</ul>
+
+<h3>3. Differences Between Physical and Chemical Changes</h3>
+<table>
+<tr><th>Physical Change</th><th>Chemical Change</th></tr>
+<tr><td>No new substance is formed.</td><td>One or more new substances are formed.</td></tr>
+<tr><td>Often reversible.</td><td>Often difficult to reverse.</td></tr>
+<tr><td>Usually involves changes in size, shape or state.</td><td>Involves a change in chemical composition.</td></tr>
+<tr><td>Example: melting ice.</td><td>Example: rusting iron.</td></tr>
+</table>
+
+<h3>4. Signs of Chemical Change</h3>
+<ul>
+<li>Production of a gas.</li>
+<li>Change in colour.</li>
+<li>Formation of a solid called a precipitate.</li>
+<li>Release or absorption of heat.</li>
+<li>Production of light in some reactions.</li>
+</ul>
+
+<div class="note">A change in colour or temperature alone does not always prove that a chemical reaction has occurred. Scientists consider all the evidence.</div>
+
+<h3>Revision Questions</h3>
+<ol>
+<li>Define physical change.</li>
+<li>What is a chemical change?</li>
+<li>Give four examples of physical changes.</li>
+<li>Give four examples of chemical changes.</li>
+<li>State three differences between physical and chemical changes.</li>
+</ol>
+</div>
+
+<!-- THEME 2 -->
+
+<div class="term" id="theme2">THEME 2: REPRODUCTION IN PLANTS AND ANIMALS</div>
+
+<div class="unit" id="unit3">
+<h2>Unit 1: Sexual Reproduction in a Named Flowering Plant</h2>
+
+<h3>1. Meaning of Sexual Reproduction</h3>
+<p>Sexual reproduction is the process by which a new organism is produced through the joining of male and female reproductive cells, called gametes.</p>
+
+<h3>2. Structure of a Flower</h3>
+<p>A flower is the reproductive structure of many flowering plants. It contains parts that help the plant reproduce.</p>
+
+<table>
+<tr><th>Flower Part</th><th>Function</th></tr>
+<tr><td>Sepal</td><td>Protects the flower when it is still a bud.</td></tr>
+<tr><td>Petal</td><td>Often attracts insects and other pollinators.</td></tr>
+<tr><td>Anther</td><td>Produces pollen grains.</td></tr>
+<tr><td>Filament</td><td>Supports the anther.</td></tr>
+<tr><td>Stigma</td><td>Receives pollen grains.</td></tr>
+<tr><td>Style</td><td>Connects the stigma to the ovary.</td></tr>
+<tr><td>Ovary</td><td>Contains the ovules.</td></tr>
+<tr><td>Ovule</td><td>Contains the female reproductive cell and develops into a seed after fertilisation.</td></tr>
+</table>
+
+<p>The male reproductive part is called the <b>stamen</b>. It consists of the anther and filament.</p>
+<p>The female reproductive part is called the <b>carpel or pistil</b>. It consists of the stigma, style and ovary.</p>
+
+<h3>3. Pollination</h3>
+<p>Pollination is the transfer of pollen grains from the anther to the stigma of a flower of the same species.</p>
+
+<h3>4. Types of Pollination</h3>
+<ul>
+<li><b>Self-pollination:</b> The transfer of pollen from the anther to the stigma of the same flower or another flower on the same plant.</li>
+<li><b>Cross-pollination:</b> The transfer of pollen from a flower on one plant to a flower on another plant of the same species.</li>
+</ul>
+
+<table>
+<tr><th>Self-pollination</th><th>Cross-pollination</th></tr>
+<tr><td>Usually occurs within the same plant.</td><td>Occurs between different plants of the same species.</td></tr>
+<tr><td>Does not always require an external pollinating agent.</td><td>Usually depends on agents such as wind, insects or water.</td></tr>
+<tr><td>Usually produces less genetic variation.</td><td>Can produce greater genetic variation.</td></tr>
+</table>
+
+<h3>5. Agents of Pollination</h3>
+<ul>
+<li>Insects such as bees and butterflies.</li>
+<li>Wind.</li>
+<li>Water.</li>
+<li>Birds.</li>
+<li>Other animals.</li>
+</ul>
+
+<h3>6. Fertilisation in Flowering Plants</h3>
+<p>After pollination, a pollen grain may grow a pollen tube through the style towards the ovule. The male gamete travels through this tube and joins with the female gamete. This process is called fertilisation.</p>
+
+<h3>7. Formation of Seeds and Fruits</h3>
+<ul>
+<li>After fertilisation, the ovule develops into a seed.</li>
+<li>The ovary usually develops into a fruit.</li>
+<li>The seed contains a young plant called an embryo.</li>
+<li>The fruit helps protect the seeds and may assist in their dispersal.</li>
+</ul>
+
+<div class="note">Study a fresh flower under your teacher's guidance. Identify the sepals, petals, stamens and carpel. Practise drawing and labelling the flower.</div>
+
+</div>
+
+<div class="unit" id="unit4">
+<h2>Unit 2: Dispersal of Fruits and Seeds</h2>
+
+<h3>1. Meaning of Seed Dispersal</h3>
+<p>Seed dispersal is the movement or spreading of seeds and fruits away from the parent plant to new places where they may grow.</p>
+
+<h3>2. Methods of Seed Dispersal</h3>
+
+<p><b>A. Dispersal by Wind</b></p>
+<p>Some seeds are light, small or have wings and hairs that help the wind carry them.</p>
+<p>Examples include cotton seeds and some grass seeds.</p>
+
+<p><b>B. Dispersal by Water</b></p>
+<p>Some fruits and seeds can float and are carried by water to other places.</p>
+<p>Example: coconut.</p>
+
+<p><b>C. Dispersal by Animals</b></p>
+<p>Animals may eat fruits and later deposit the seeds in another location. Some seeds also have hooks that attach to animal fur.</p>
+<p>Examples include guava seeds and hooked seeds.</p>
+
+<p><b>D. Dispersal by Explosive Mechanism</b></p>
+<p>Some fruits split open suddenly when ripe and scatter their seeds.</p>
+<p>Examples include certain bean and pea pods.</p>
+
+<h3>3. Importance of Seed Dispersal</h3>
+<ul>
+<li>Prevents overcrowding around the parent plant.</li>
+<li>Reduces competition for water, sunlight and minerals.</li>
+<li>Allows plants to spread to new areas.</li>
+<li>Helps plants survive in different environments.</li>
+<li>Encourages the growth of new plants.</li>
+</ul>
+
+</div>
+
+<div class="unit" id="unit5">
+<h2>Unit 3: Germination of Seeds</h2>
+
+<h3>1. Meaning of Germination</h3>
+<p>Germination is the process by which a seed begins to grow and develop into a new plant under suitable conditions.</p>
+
+<h3>2. Types of Germination</h3>
+<ul>
+<li><b>Epigeal germination:</b> The cotyledons are carried above the soil surface as the seedling grows. Example: bean.</li>
+<li><b>Hypogeal germination:</b> The cotyledons remain below the soil surface while the shoot grows above it. Example: maize.</li>
+</ul>
+
+<h3>3. Conditions Necessary for Germination</h3>
+<ul>
+<li><b>Water:</b> Softens the seed coat and activates processes inside the seed.</li>
+<li><b>Oxygen:</b> Needed for respiration, which releases energy for growth.</li>
+<li><b>Suitable temperature:</b> Allows the processes needed for germination to take place.</li>
+</ul>
+
+<p>Some seeds also need special conditions such as light or darkness, depending on the plant species.</p>
+
+<h3>4. Stages of Germination</h3>
+<ol>
+<li>The seed absorbs water and swells.</li>
+<li>The seed coat breaks open.</li>
+<li>The radicle emerges and develops into the root.</li>
+<li>The plumule develops into the shoot.</li>
+<li>The young plant develops leaves and begins to grow independently.</li>
+</ol>
+
+<h3>5. Parts of a Germinating Seed</h3>
+<ul>
+<li><b>Radicle:</b> Develops into the root.</li>
+<li><b>Plumule:</b> Develops into the shoot.</li>
+<li><b>Cotyledon:</b> Stores or supplies food to the developing embryo.</li>
+<li><b>Seed coat:</b> Protects the seed.</li>
+<li><b>Embryo:</b> The young developing plant inside the seed.</li>
+</ul>
+
+<h3>6. Simple Germination Investigation</h3>
+<p>Under teacher guidance, pupils can observe bean or maize seeds placed in suitable conditions. Keep a record of the changes over several days.</p>
+<p>Compare seeds given suitable water, air and warmth with seeds kept under unsuitable conditions. Use the observations to identify the conditions needed for germination.</p>
+
+<div class="note">Draw and label the stages of germination in a bean seed and a maize seedling.</div>
+
+  
+</div>
+
+<!-- THEME 3 -->
+
+<div class="term" id="theme3">THEME 3: CHEMICAL REACTIONS</div>
+
+<div class="unit" id="unit6">
+<h2>Unit 1: Hydrogen</h2>
+
+<h3>1. Meaning of Hydrogen</h3>
+<p>Hydrogen is a chemical element with the symbol H and atomic number 1. It is the lightest element and normally exists as a colourless, odourless gas made up of H₂ molecules.</p>
+
+<h3>2. Properties of Hydrogen</h3>
+<ul>
+<li>It is colourless.</li>
+<li>It is odourless.</li>
+<li>It is the lightest element.</li>
+<li>It exists as H₂ molecules under ordinary conditions.</li>
+<li>It is slightly soluble in water.</li>
+<li>It is highly flammable.</li>
+<li>It reacts with oxygen to form water.</li>
+</ul>
+
+<h3>3. Laboratory Preparation of Hydrogen</h3>
+<p>Hydrogen can be produced when certain reactive metals, such as zinc, react with dilute acids. The gas may be collected over water because hydrogen is only slightly soluble in water.</p>
+
+<p>Example word equation:</p>
+<p><b>Zinc + Hydrochloric acid → Zinc chloride + Hydrogen</b></p>
+
+<p>Balanced chemical equation:</p>
+<p><b>Zn + 2HCl → ZnCl₂ + H₂</b></p>
+
+<div class="note">This reaction is studied as a classroom chemistry concept. The preparation and collection of hydrogen must only be demonstrated by a qualified teacher in a properly equipped laboratory. Hydrogen catches fire easily, so pupils should not attempt to produce or ignite it themselves.</div>
+
+<h3>4. Uses of Hydrogen</h3>
+<ul>
+<li>Production of ammonia for fertilisers.</li>
+<li>Manufacture of some chemicals.</li>
+<li>Use as a fuel in certain specialised systems.</li>
+<li>Use in fuel cells to produce electricity.</li>
+<li>Processing of some petroleum products.</li>
+</ul>
+
+  
+</div>
+
+<div class="unit" id="unit7">
+<h2>Unit 2: Simple Reactivity Series of Metals</h2>
+
+<h3>1. Meaning of Reactivity Series</h3>
+<p>The reactivity series is an arrangement of metals in order of their chemical reactivity, from the most reactive to the least reactive.</p>
+
+<h3>2. Simple Reactivity Series</h3>
+<p>A commonly used school-level reactivity series is:</p>
+
+<div class="note"><b>Potassium → Sodium → Calcium → Magnesium → Aluminium → Zinc → Iron → Lead → Hydrogen → Copper → Silver → Gold</b></div>
+
+<p>Metals near the beginning are generally more reactive than those lower down the list.</p>
+
+<h3>3. Reactivity of Metals</h3>
+<p>Reactivity describes how readily a metal takes part in a chemical reaction.</p>
+<ul>
+<li>Highly reactive metals react readily with certain substances.</li>
+<li>Less reactive metals react less readily.</li>
+<li>Some metals can displace less reactive metals from their compounds.</li>
+</ul>
+
+<h3>4. Displacement Reactions</h3>
+<p>A more reactive metal can displace a less reactive metal from a solution of its salt.</p>
+<p>For example, iron can displace copper from copper sulphate solution.</p>
+
+<p><b>Iron + Copper sulphate → Iron sulphate + Copper</b></p>
+
+<p><b>Fe + CuSO₄ → FeSO₄ + Cu</b></p>
+
+<h3>5. Importance of the Reactivity Series</h3>
+<ul>
+<li>Helps predict how metals will react.</li>
+<li>Helps explain displacement reactions.</li>
+<li>Helps explain why some metals corrode more easily than others.</li>
+<li>Helps in choosing suitable metals for different uses.</li>
+<li>Helps explain methods used to extract metals from ores.</li>
+</ul>
+
+<div class="note">The reactivity series is a guide to comparing metals. Actual reactions also depend on the conditions and substances involved.</div>
+
+<h3>Revision Questions</h3>
+<ol>
+<li>Define the reactivity series.</li>
+<li>Arrange five metals in order of reactivity.</li>
+<li>What is a displacement reaction?</li>
+<li>Explain why iron can displace copper from copper sulphate solution.</li>
+<li>State three uses of the reactivity series.</li>
+</ol>
+</div>
+
+<div class="unit" id="unit8">
+<h2>Unit 3: Simple Balanced Chemical Equations</h2>
+
+<h3>1. Meaning of a Chemical Equation</h3>
+<p>A chemical equation is a symbolic representation of a chemical reaction. It shows the substances that react and the substances formed.</p>
+
+<ul>
+<li><b>Reactants:</b> The starting substances in a chemical reaction.</li>
+<li><b>Products:</b> The new substances formed during the reaction.</li>
+</ul>
+
+<h3>2. Word Equations</h3>
+<p>A word equation uses the names of substances to represent a chemical reaction.</p>
+
+<p>Example:</p>
+<p><b>Hydrogen + Oxygen → Water</b></p>
+
+<h3>3. Symbol Equations</h3>
+<p>A symbol equation uses chemical symbols and formulae instead of the full names of substances.</p>
+
+<p>Example:</p>
+<p>H₂ + O₂ → H₂O</p>
+
+<h3>4. Meaning of a Balanced Equation</h3>
+<p>A balanced chemical equation has the same number of atoms of each element on both sides of the equation.</p>
+<p>This follows the law of conservation of mass: matter is not created or destroyed during an ordinary chemical reaction.</p>
+
+<h3>5. Balancing Chemical Equations</h3>
+<p>To balance an equation, place suitable whole-number coefficients in front of the chemical formulae. Do not change the small numbers within the formulae.</p>
+
+<p><b>Example 1: Formation of water</b></p>
+<p>Unbalanced: H₂ + O₂ → H₂O</p>
+<p>Balanced: <b>2H₂ + O₂ → 2H₂O</b></p>
+
+<p><b>Example 2: Formation of ammonia</b></p>
+<p>Unbalanced: N₂ + H₂ → NH₃</p>
+<p>Balanced: <b>N₂ + 3H₂ → 2NH₃</b></p>
+
+<p><b>Example 3: Decomposition of potassium chlorate</b></p>
+<p>Unbalanced: KClO₃ → KCl + O₂</p>
+<p>Balanced: <b>2KClO₃ → 2KCl + 3O₂</b></p>
+
+<h3>6. State Symbols</h3>
+<table>
+<tr><th>Symbol</th><th>Meaning</th></tr>
+<tr><td>(s)</td><td>Solid</td></tr>
+<tr><td>(l)</td><td>Liquid</td></tr>
+<tr><td>(g)</td><td>Gas</td></tr>
+<tr><td>(aq)</td><td>Aqueous solution – dissolved in water</td></tr>
+</table>
+
+<p>Example: H₂(g) + O₂(g) → H₂O(l)</p>
+
+</div>
+
+<!-- THEME 4 -->
+
+<div class="term" id="theme4">THEME 4: ENERGY</div>
+
+<div class="unit" id="unit9">
+<h2>Unit 1: Light Energy and Our Sight</h2>
+
+<h3>1. Meaning of Light</h3>
+<p>Light is a form of energy that enables us to see objects. It travels in straight lines through a uniform transparent medium.</p>
+
+<h3>2. Sources of Light</h3>
+<ul>
+<li><b>Natural sources:</b> The Sun, stars and lightning.</li>
+<li><b>Artificial sources:</b> Electric bulbs, torches and lamps.</li>
+</ul>
+
+<h3>3. Rectilinear Propagation of Light</h3>
+<p>Rectilinear propagation means that light travels in straight lines when it moves through a uniform medium.</p>
+<p>This can be demonstrated using aligned holes in pieces of cardboard and a torch under teacher supervision.</p>
+
+<h3>4. Eclipse</h3>
+<p>An eclipse occurs when one celestial body moves into the shadow of another or blocks its light.</p>
+
+<ul>
+<li><b>Solar eclipse:</b> Occurs when the Moon passes between the Sun and Earth and blocks some or all of the Sun's light from reaching part of Earth.</li>
+<li><b>Lunar eclipse:</b> Occurs when Earth comes between the Sun and Moon, causing Earth's shadow to fall on the Moon.</li>
+</ul>
+
+<h3>5. Pinhole Camera</h3>
+<p>A pinhole camera is a simple device that forms an image when light passes through a very small hole into a darkened box.</p>
+<ul>
+<li>It forms an inverted image.</li>
+<li>The image is usually smaller or larger depending on the distances involved.</li>
+<li>It works because light travels in straight lines.</li>
+</ul>
+
+<h3>6. Reflection of Light</h3>
+<p>Reflection is the bouncing back of light when it strikes a surface.</p>
+
+<p><b>Important terms:</b></p>
+<ul>
+<li><b>Incident ray:</b> The ray of light that strikes a surface.</li>
+<li><b>Reflected ray:</b> The ray that bounces away from the surface.</li>
+<li><b>Normal:</b> An imaginary line drawn at right angles to the surface at the point where the light strikes.</li>
+<li><b>Angle of incidence:</b> The angle between the incident ray and the normal.</li>
+<li><b>Angle of reflection:</b> The angle between the reflected ray and the normal.</li>
+</ul>
+
+<h3>7. Laws of Reflection</h3>
+<ol>
+<li>The angle of incidence is equal to the angle of reflection.</li>
+<li>The incident ray, reflected ray and normal all lie in the same plane.</li>
+</ol>
+
+<h3>8. Refraction of Light</h3>
+<p>Refraction is the bending or change in direction of light when it passes from one transparent medium into another because its speed changes.</p>
+<p>Example: A pencil partly placed in water may appear bent.</p>
+
+
+</div>
+
+<div class="unit" id="unit10">
+<h2>Unit 2: Images and Refraction of Light</h2>
+
+<h3>1. Meaning of an Image</h3>
+<p>An image is a representation of an object formed when light rays meet or appear to meet after reflection or refraction.</p>
+
+<h3>2. Images in a Plane Mirror</h3>
+<p>A plane mirror is a flat reflecting surface.</p>
+<p>The image formed by a plane mirror has the following characteristics:</p>
+<ul>
+<li>It is virtual.</li>
+<li>It is upright.</li>
+<li>It is the same size as the object.</li>
+<li>It is laterally inverted, meaning left and right appear reversed.</li>
+<li>It appears as far behind the mirror as the object is in front of it.</li>
+</ul>
+
+<h3>3. Refraction Between Transparent Media</h3>
+<p>When light travels from air into water or glass, its speed changes and its direction may change. This is refraction.</p>
+<ul>
+<li>Light bends towards the normal when it enters a more optically dense medium at an angle.</li>
+<li>Light bends away from the normal when it enters a less optically dense medium at an angle.</li>
+</ul>
+
+<h3>4. Lenses</h3>
+<p>A lens is a transparent material with one or more curved surfaces that refracts light.</p>
+
+<ul>
+<li><b>Converging lens:</b> Thicker at the centre than at the edges. It brings parallel rays of light together at a focus.</li>
+<li><b>Diverging lens:</b> Thinner at the centre than at the edges. It spreads parallel rays of light apart.</li>
+</ul>
+
+<h3>5. Principal Focus</h3>
+<p>The principal focus of a converging lens is the point on the principal axis where rays that enter parallel to the axis meet after refraction.</p>
+
+<h3>6. Focal Length</h3>
+<p>Focal length is the distance between the optical centre of a lens and its principal focus.</p>
+
+<h3>7. Uses of a Single Lens</h3>
+<ul>
+<li><b>Magnifying glass:</b> Uses a converging lens to produce a magnified image of a nearby object.</li>
+<li><b>Human eye:</b> Uses a lens to focus light onto the retina.</li>
+<li><b>Camera:</b> Uses a lens system to focus light and form an image on a sensor or film.</li>
+</ul>
+
+</div>
+
+<div class="unit" id="unit11">
+<h2>Unit 3: Structure of the Eye Related to Seeing and Image Formation</h2>
+
+<h3>1. The Human Eye</h3>
+<p>The human eye is a sense organ that detects light and enables us to see. It works by focusing light onto the retina, where light-sensitive cells convert it into nerve signals sent to the brain.</p>
+
+<h3>2. Main Structures of the Eye</h3>
+<table>
+<tr><th>Part</th><th>Function</th></tr>
+<tr><td>Cornea</td><td>Transparent front covering that bends incoming light.</td></tr>
+<tr><td>Iris</td><td>Controls the size of the pupil.</td></tr>
+<tr><td>Pupil</td><td>Opening through which light enters the eye.</td></tr>
+<tr><td>Lens</td><td>Focuses light onto the retina.</td></tr>
+<tr><td>Retina</td><td>Contains light-sensitive cells that detect light.</td></tr>
+<tr><td>Optic nerve</td><td>Carries visual signals to the brain.</td></tr>
+<tr><td>Ciliary muscles</td><td>Change the shape of the lens for focusing.</td></tr>
+<tr><td>Suspensory ligaments</td><td>Help hold the lens and assist in changing its shape.</td></tr>
+<tr><td>Sclera</td><td>Strong outer covering that protects the eye.</td></tr>
+</table>
+
+<h3>3. How the Eye Forms Images</h3>
+<ol>
+<li>Light enters through the cornea.</li>
+<li>Light passes through the pupil.</li>
+<li>The lens focuses light onto the retina.</li>
+<li>Light-sensitive cells in the retina respond to the light.</li>
+<li>The optic nerve carries signals to the brain.</li>
+<li>The brain interprets the signals, allowing us to see.</li>
+</ol>
+
+<h3>4. Comparing the Eye and a Camera</h3>
+<table>
+<tr><th>Human Eye</th><th>Camera</th></tr>
+<tr><td>Cornea and lens help focus light.</td><td>Camera lens focuses light.</td></tr>
+<tr><td>Iris controls the pupil.</td><td>Aperture controls the amount of light entering.</td></tr>
+<tr><td>Pupil allows light to enter.</td><td>Aperture opening allows light to enter.</td></tr>
+<tr><td>Retina receives the image.</td><td>Film or digital sensor records the image.</td></tr>
+</table>
+
+<h3>5. Common Eye Defects</h3>
+<p><b>Short-sightedness (Myopia)</b></p>
+<p>A person with short-sightedness can see nearby objects clearly but has difficulty seeing distant objects. It is commonly corrected using a diverging lens.</p>
+
+<p><b>Long-sightedness (Hyperopia)</b></p>
+<p>A person with long-sightedness may see distant objects more clearly than nearby objects. It is commonly corrected using a converging lens.</p>
+
+<p><b>Astigmatism</b></p>
+<p>A condition in which irregular curvature of the cornea or lens causes blurred or distorted vision. Corrective lenses may help.</p>
+
+<h3>6. Some Eye Diseases and Conditions</h3>
+<ul>
+<li><b>Cataract:</b> Clouding of the eye's natural lens, which can cause blurred vision.</li>
+<li><b>Glaucoma:</b> A group of eye conditions that damage the optic nerve and may lead to vision loss.</li>
+<li><b>Colour blindness:</b> Difficulty distinguishing certain colours, often due to inherited differences in colour-sensitive cells.</li>
+</ul>
+
+<h3>7. Dispersion of Light</h3>
+<p>Dispersion is the splitting of white light into its different colours when it passes through a prism.</p>
+<p>The seven commonly named colours are:</p>
+<div class="note"><b>Red, Orange, Yellow, Green, Blue, Indigo and Violet (ROYGBIV).</b></div>
+<p>These colours appear because different wavelengths of light are refracted by different amounts.</p>
+
+<div class="note">Draw and label the human eye. Never look directly at the Sun, even through a lens, telescope or other optical instrument.</div>
+
+</div>
+
+<div class="unit" id="unit12">
+<h2>Unit 4: Sound and Hearing</h2>
+
+<h3>1. Meaning of Sound</h3>
+<p>Sound is a form of energy produced by vibrating objects. It travels through a medium such as a solid, liquid or gas.</p>
+
+<h3>2. Meaning of Hearing</h3>
+<p>Hearing is the ability to detect and interpret sound using the ears and the brain.</p>
+
+<h3>3. How Sound Is Produced</h3>
+<p>Sound is produced when an object vibrates. For example, a drum produces sound when its stretched surface vibrates after being struck.</p>
+
+<h3>4. Transmission of Sound</h3>
+<p>Sound requires a material medium to travel. It cannot travel through a perfect vacuum because there are no particles to carry the vibrations.</p>
+
+<p>Sound can travel through:</p>
+<ul>
+<li>Solids.</li>
+<li>Liquids.</li>
+<li>Gases.</li>
+</ul>
+
+<p>At the same temperature, sound generally travels fastest in solids and slowest in gases.</p>
+
+<h3>5. How the Human Ear Hears Sound</h3>
+<ol>
+<li>The outer ear collects sound waves.</li>
+<li>The sound waves travel through the ear canal.</li>
+<li>The eardrum vibrates.</li>
+<li>Small bones in the middle ear transmit the vibrations.</li>
+<li>The cochlea in the inner ear converts the vibrations into nerve signals.</li>
+<li>The auditory nerve carries the signals to the brain.</li>
+</ol>
+
+<h3>6. Factors That Affect Hearing</h3>
+<ul>
+<li>Very loud sounds can damage hearing.</li>
+<li>Ear infections may affect hearing.</li>
+<li>Blockages in the ear may reduce hearing.</li>
+<li>Some injuries and illnesses can affect the ear.</li>
+<li>Age-related changes may reduce hearing ability.</li>
+</ul>
+
+<h3>7. Lightning and Thunder</h3>
+<p>Lightning is a bright flash caused by electrical discharge in the atmosphere. Thunder is the sound produced by the rapid heating and expansion of air around the lightning channel.</p>
+<p>Light travels much faster than sound. Therefore, we usually see lightning before hearing thunder.</p>
+
+<h3>8. Heat, Sound and Light</h3>
+<table>
+<tr><th>Form of Energy</th><th>Description</th><th>Example</th></tr>
+<tr><td>Heat</td><td>Energy transferred because of a temperature difference.</td><td>Warmth from the Sun.</td></tr>
+<tr><td>Sound</td><td>Energy carried by vibrations through a medium.</td><td>Sound from a drum.</td></tr>
+<tr><td>Light</td><td>Energy that enables vision.</td><td>Light from a bulb.</td></tr>
+</table>
+
+<div class="note">Protect your hearing. Avoid prolonged exposure to loud sounds and seek help from a health professional if you experience hearing problems.</div>
+
+</div>
+
+<div class="unit" id="unit13">
+<h2>Unit 5: Force, Work, Energy and Power</h2>
+
+<h3>1. Force</h3>
+<p>Force is a push or pull that can change or tend to change the state of motion, direction or shape of an object.</p>
+<p>The SI unit of force is the newton (N).</p>
+
+<h3>2. Work</h3>
+<p>Work is done when a force causes an object to move through a distance in the direction of the force.</p>
+<p><b>Work = Force × Distance</b></p>
+<p>SI unit: joule (J).</p>
+
+<h3>3. Energy</h3>
+<p>Energy is the ability or capacity to do work or cause change.</p>
+<p>The SI unit of energy is the joule (J).</p>
+
+<h3>4. Power</h3>
+<p>Power is the rate at which work is done or energy is transferred.</p>
+<p><b>Power = Work Done ÷ Time Taken</b></p>
+<p>SI unit: watt (W).</p>
+
+<h3>5. Differences Between Force, Work, Energy and Power</h3>
+<table>
+<tr><th>Quantity</th><th>Meaning</th><th>SI Unit</th></tr>
+<tr><td>Force</td><td>A push or pull.</td><td>Newton (N)</td></tr>
+<tr><td>Work</td><td>Force causing movement through a distance.</td><td>Joule (J)</td></tr>
+<tr><td>Energy</td><td>Capacity to do work or cause change.</td><td>Joule (J)</td></tr>
+<tr><td>Power</td><td>Rate of doing work.</td><td>Watt (W)</td></tr>
+</table>
+
+<h3>6. Measuring Force</h3>
+<p>A spring balance is an instrument used to measure force or weight. Its readings are commonly expressed in newtons.</p>
+
+<h3>7. Effects of Force</h3>
+<ul>
+<li>It can start or stop motion.</li>
+<li>It can increase or decrease speed.</li>
+<li>It can change the direction of motion.</li>
+<li>It can change the shape of an object.</li>
+<li>It can change the size of an object.</li>
+</ul>
+
+<h3>8. Formulae</h3>
+<p><b>Work done:</b></p>
+<p>W = F × d</p>
+
+<p><b>Power:</b></p>
+<p>P = W ÷ t</p>
+
+<p><b>Force:</b></p>
+<p>F = W ÷ d</p>
+
+<p>Where:</p>
+<ul>
+<li>W = Work done in joules (J)</li>
+<li>F = Force in newtons (N)</li>
+<li>d = Distance in metres (m)</li>
+<li>P = Power in watts (W)</li>
+<li>t = Time in seconds (s)</li>
+</ul>
+
+<h3>Worked Examples</h3>
+<p><b>Example 1:</b> A force of 10 N moves an object through 5 m. Calculate the work done.</p>
+<p>Work = Force × Distance</p>
+<p>= 10 × 5</p>
+<p><b>= 50 J</b></p>
+
+<p><b>Example 2:</b> A machine does 200 J of work in 10 seconds. Calculate its power.</p>
+<p>Power = Work ÷ Time</p>
+<p>= 200 ÷ 10</p>
+<p><b>= 20 W</b></p>
+
+<p><b>Example 3:</b> A force does 60 J of work over a distance of 3 m. Find the force.</p>
+<p>Force = Work ÷ Distance</p>
+<p>= 60 ÷ 3</p>
+<p><b>= 20 N</b></p>
+
+
+</div>
+
+<!-- THEME 5 -->
+
+<div class="term" id="theme5">THEME 5: LIVING THINGS AND THEIR ECOSYSTEMS</div>
+
+<div class="unit" id="unit14">
+<h2>Unit 1: Food Chains and Food Webs</h2>
+
+<h3>1. Ecosystem</h3>
+<p>An ecosystem is a community of living organisms interacting with one another and with the non-living parts of their environment.</p>
+
+<h3>2. Habitat</h3>
+<p>A habitat is the natural place where an organism lives.</p>
+<p>Examples include forests, rivers, ponds, grasslands and gardens.</p>
+
+<h3>3. Food Chain</h3>
+<p>A food chain is a sequence that shows how energy and food pass from one organism to another through feeding relationships.</p>
+
+<p>Example:</p>
+<div class="note"><b>Sun → Grass → Grasshopper → Frog → Snake</b></div>
+
+<p>The arrows show the direction in which energy is transferred.</p>
+
+<h3>4. Producers</h3>
+<p>Producers are organisms that make their own food, usually through photosynthesis.</p>
+<p>Examples include green plants and algae.</p>
+
+<h3>5. Consumers</h3>
+<p>Consumers are organisms that obtain energy by feeding on other organisms.</p>
+<ul>
+<li><b>Primary consumers:</b> Feed directly on producers. Example: grasshopper.</li>
+<li><b>Secondary consumers:</b> Feed on primary consumers. Example: frog in the food chain above.</li>
+<li><b>Tertiary consumers:</b> Feed on secondary consumers. Example: snake in the example chain.</li>
+</ul>
+
+<h3>6. Decomposers</h3>
+<p>Decomposers break down dead organisms and waste materials, returning nutrients to the environment.</p>
+<p>Examples include bacteria and fungi.</p>
+
+<h3>7. Food Web</h3>
+<p>A food web is a network of interconnected food chains in an ecosystem. It shows the different feeding relationships among organisms.</p>
+
+<h3>8. Energy Flow in an Ecosystem</h3>
+<ul>
+<li>The Sun is the main source of energy for most ecosystems.</li>
+<li>Green plants capture sunlight during photosynthesis.</li>
+<li>Consumers obtain energy by feeding on plants or other animals.</li>
+<li>Energy is transferred from one feeding level to another.</li>
+<li>Some energy is lost to the surroundings at each level.</li>
+</ul>
+
+<h3>9. Activities That Disrupt Ecosystems</h3>
+<ul>
+<li>Deforestation.</li>
+<li>Pollution of rivers and streams.</li>
+<li>Overhunting and overfishing.</li>
+<li>Destruction of habitats.</li>
+<li>Uncontrolled bush burning.</li>
+<li>Excessive use of harmful chemicals.</li>
+</ul>
+
+
+</div>
+
+<div class="unit" id="unit15">
+<h2>Unit 2: Carbon Cycle</h2>
+
+<h3>1. Meaning of Carbon Cycle</h3>
+<p>The carbon cycle is the continuous movement of carbon between the atmosphere, living organisms, soil, oceans and other parts of the Earth.</p>
+
+<h3>2. Importance of Carbon</h3>
+<p>Carbon is an important element found in living organisms and many substances, including food, fuels and carbon dioxide.</p>
+
+<h3>3. Processes Involved in the Carbon Cycle</h3>
+
+<p><b>A. Photosynthesis</b></p>
+<p>Green plants absorb carbon dioxide from the atmosphere and use it to make food during photosynthesis.</p>
+
+<p><b>B. Respiration</b></p>
+<p>Plants, animals and other organisms release carbon dioxide into the atmosphere during cellular respiration.</p>
+
+<p><b>C. Combustion</b></p>
+<p>Combustion is the burning of substances. Burning fuels and wood releases carbon dioxide into the atmosphere.</p>
+
+<p><b>D. Decomposition</b></p>
+<p>Decomposers break down dead plants and animals. This process returns carbon to the soil and atmosphere.</p>
+
+<h3>4. How Carbon Moves in Nature</h3>
+<ol>
+<li>Plants absorb carbon dioxide from the air during photosynthesis.</li>
+<li>Animals obtain carbon by feeding on plants or other animals.</li>
+<li>Plants and animals release carbon dioxide during respiration.</li>
+<li>Dead organisms are broken down by decomposers.</li>
+<li>Combustion releases carbon dioxide into the atmosphere.</li>
+<li>Carbon continues to move through the environment in a cycle.</li>
+</ol>
+
+<h3>5. Importance of the Carbon Cycle</h3>
+<ul>
+<li>Recycles carbon in nature.</li>
+<li>Provides carbon needed by plants to make food.</li>
+<li>Supports the movement of carbon through food chains.</li>
+<li>Helps maintain the balance of carbon in the environment.</li>
+</ul>
+
+
+</div>
+
+<div class="unit" id="unit16">
+<h2>Unit 3: Interdependence in the School Garden</h2>
+
+<h3>1. Meaning of Interdependence</h3>
+<p>Interdependence is the relationship in which organisms depend on one another for food, shelter, protection, pollination or other needs.</p>
+
+<h3>2. Organisms Found in a School Garden</h3>
+<ul>
+<li>Grass and other plants.</li>
+<li>Butterflies.</li>
+<li>Bees.</li>
+<li>Earthworms.</li>
+<li>Ants.</li>
+<li>Grasshoppers.</li>
+<li>Birds.</li>
+<li>Frogs and lizards.</li>
+</ul>
+
+<h3>3. How Organisms Depend on One Another</h3>
+<ul>
+<li>Bees and butterflies obtain nectar from flowers and may help with pollination.</li>
+<li>Birds may feed on insects and fruits.</li>
+<li>Earthworms help improve soil structure.</li>
+<li>Plants provide food and shelter for many organisms.</li>
+<li>Decomposers break down dead organisms and return nutrients to the soil.</li>
+</ul>
+
+<h3>4. Producers and Consumers in a School Garden</h3>
+<table>
+<tr><th>Organisms</th><th>Role</th></tr>
+<tr><td>Grass, shrubs and trees</td><td>Producers</td></tr>
+<tr><td>Grasshoppers and caterpillars</td><td>Consumers</td></tr>
+<tr><td>Birds and lizards</td><td>Consumers</td></tr>
+<tr><td>Bacteria and fungi</td><td>Decomposers</td></tr>
+</table>
+
+<h3>5. Adaptation to the Environment</h3>
+<p>Adaptation is a feature or behaviour that helps an organism survive in its environment.</p>
+<ul>
+<li>Some insects have colours that help them blend into their surroundings.</li>
+<li>Birds have different beak shapes suited to different foods.</li>
+<li>Some plants have broad leaves to capture sunlight.</li>
+<li>Earthworms have bodies suited to moving through soil.</li>
+</ul>
+
+<h3>6. Constructing a Food Web</h3>
+<p>To construct a food web, identify the organisms in a habitat, determine what each organism eats and connect the feeding relationships with arrows pointing towards the organism receiving the energy.</p>
+
+<div class="note"><b>Activity:</b> Observe your school garden. List five organisms, classify them as producers or consumers, and draw a simple food web showing how they depend on one another.</div>
+
+</div>
+
+<div class="unit" id="unit17">
+<h2>Unit 4: Human Activities on the Environment</h2>
+
+<h3>1. Meaning of Environment</h3>
+<p>The environment includes all the living and non-living things surrounding an organism.</p>
+
+<h3>2. Human Activities That Affect the Environment</h3>
+<ul>
+<li>Deforestation.</li>
+<li>Mining and quarrying.</li>
+<li>Road construction.</li>
+<li>Uncontrolled bush burning.</li>
+<li>Improper refuse disposal.</li>
+<li>Destruction of wetlands.</li>
+<li>Pollution from industries and vehicles.</li>
+<li>Overfishing and destruction of wildlife habitats.</li>
+</ul>
+
+<h3>3. Consequences of Harmful Activities</h3>
+<ul>
+<li>Loss of natural habitats.</li>
+<li>Soil erosion.</li>
+<li>Flooding.</li>
+<li>Loss of biodiversity.</li>
+<li>Contamination of water sources.</li>
+<li>Air pollution and respiratory problems.</li>
+<li>Reduced soil fertility.</li>
+</ul>
+
+<h3>4. Methods of Refuse Disposal</h3>
+<ul>
+<li><b>Sanitary landfill:</b> Waste is placed and managed in a properly designed disposal site.</li>
+<li><b>Composting:</b> Suitable organic waste is allowed to decompose into useful material for soil.</li>
+<li><b>Recycling:</b> Materials such as paper, glass and some plastics are processed for reuse.</li>
+<li><b>Controlled collection:</b> Waste is collected and transported to approved disposal facilities.</li>
+</ul>
+
+<div class="note">Open dumping and uncontrolled burning of refuse are harmful to people and the environment.</div>
+
+<h3>5. Air Pollution</h3>
+<p>Air pollution occurs when harmful substances enter the atmosphere and make the air unsafe or unhealthy.</p>
+
+<p>Causes include:</p>
+<ul>
+<li>Smoke from vehicles.</li>
+<li>Smoke from factories.</li>
+<li>Burning of refuse.</li>
+<li>Dust from roads and construction sites.</li>
+<li>Smoke from uncontrolled bush fires.</li>
+</ul>
+
+<h3>6. Water Pollution</h3>
+<p>Water pollution occurs when harmful substances enter rivers, lakes, streams, groundwater or other water sources.</p>
+
+<p>Causes include:</p>
+<ul>
+<li>Dumping refuse into rivers and streams.</li>
+<li>Discharging untreated wastewater.</li>
+<li>Oil spills.</li>
+<li>Improper disposal of chemicals.</li>
+<li>Runoff carrying waste into water sources.</li>
+</ul>
+
+<h3>7. Greenhouse Effect</h3>
+<p>The greenhouse effect is the natural process in which certain gases in the atmosphere trap some of the heat radiated from Earth's surface, keeping the planet warm enough for life.</p>
+<p>However, increasing concentrations of greenhouse gases strengthen this effect and cause additional warming.</p>
+
+<h3>8. Global Warming</h3>
+<p>Global warming is the long-term increase in Earth's average temperature, mainly caused by the increase of greenhouse gases from human activities.</p>
+
+<h3>9. Climate Change</h3>
+<p>Climate change refers to long-term changes in temperature, rainfall patterns, sea levels and other features of the climate.</p>
+
+<h3>10. Ways of Protecting the Environment</h3>
+<ul>
+<li>Plant and protect trees.</li>
+<li>Dispose of waste properly.</li>
+<li>Keep rivers and streams clean.</li>
+<li>Reduce unnecessary burning of fuels and refuse.</li>
+<li>Protect wildlife and natural habitats.</li>
+<li>Use resources responsibly.</li>
+<li>Support community sanitation activities.</li>
+</ul>
+
+
+</div>
+
+<div class="unit" id="unit18">
+<h2>Unit 5: Biotic and Abiotic Factors in the Ecosystem</h2>
+
+<h3>1. Biotic Factors</h3>
+<p>Biotic factors are the living components of an ecosystem. They include plants, animals, fungi and microorganisms.</p>
+
+<p>Examples:</p>
+<ul>
+<li>Plants.</li>
+<li>Animals.</li>
+<li>Insects.</li>
+<li>Bacteria.</li>
+<li>Fungi.</li>
+</ul>
+
+<h3>2. Abiotic Factors</h3>
+<p>Abiotic factors are the non-living physical and chemical components of an ecosystem.</p>
+
+<p>Examples include:</p>
+<ul>
+<li>Rainfall.</li>
+<li>Temperature.</li>
+<li>Sunlight.</li>
+<li>Wind.</li>
+<li>Water.</li>
+<li>Soil.</li>
+<li>Air pressure.</li>
+<li>Humidity.</li>
+</ul>
+
+<h3>3. Instruments Used to Measure Abiotic Factors</h3>
+<table>
+<tr><th>Instrument</th><th>What It Measures</th></tr>
+<tr><td>Rain gauge</td><td>Amount of rainfall.</td></tr>
+<tr><td>Thermometer</td><td>Temperature.</td></tr>
+<tr><td>Barometer</td><td>Atmospheric pressure.</td></tr>
+<tr><td>Wind vane</td><td>Wind direction.</td></tr>
+<tr><td>Anemometer</td><td>Wind speed.</td></tr>
+<tr><td>Hygrometer</td><td>Humidity.</td></tr>
+</table>
+
+<h3>4. Importance of Abiotic Factors</h3>
+<ul>
+<li>Sunlight provides energy for photosynthesis.</li>
+<li>Water is necessary for the survival of organisms.</li>
+<li>Temperature affects the activities and growth of organisms.</li>
+<li>Soil provides support and minerals for many plants.</li>
+<li>Rainfall influences the availability of water.</li>
+</ul>
+
+<h3>5. Biotic and Abiotic Interactions</h3>
+<p>Living organisms interact with non-living factors in their environment. For example, plants depend on sunlight, water, air and soil to grow.</p>
+
+
+</div>
+
+<!-- THEME 6 -->
+
+<div class="term" id="theme6">THEME 6: ELECTRICITY AND ITS APPLICATION AT HOME</div>
+
+<div class="unit" id="unit19">
+<h2>Unit 1: Electrical Circuits</h2>
+
+<h3>1. Meaning of an Electrical Circuit</h3>
+<p>An electrical circuit is a complete path through which electric current flows.</p>
+
+<h3>2. Components of an Electrical Circuit</h3>
+<table>
+<tr><th>Component</th><th>Function</th></tr>
+<tr><td>Cell or battery</td><td>Provides electrical energy.</td></tr>
+<tr><td>Connecting wires</td><td>Provide a path for current.</td></tr>
+<tr><td>Switch</td><td>Opens or closes the circuit.</td></tr>
+<tr><td>Bulb</td><td>Converts electrical energy into light and heat.</td></tr>
+<tr><td>Resistor</td><td>Provides resistance to current flow.</td></tr>
+<tr><td>Ammeter</td><td>Measures electric current.</td></tr>
+<tr><td>Voltmeter</td><td>Measures potential difference.</td></tr>
+</table>
+
+<h3>3. Open and Closed Circuits</h3>
+<ul>
+<li><b>Closed circuit:</b> A complete circuit through which current can flow.</li>
+<li><b>Open circuit:</b> A broken or incomplete circuit through which current cannot flow.</li>
+</ul>
+
+<h3>4. Electric Current</h3>
+<p>Electric current is the rate of flow of electric charge through a conductor.</p>
+<p>Its SI unit is the ampere (A). An ammeter is used to measure current.</p>
+
+<h3>5. Voltage</h3>
+<p>Voltage, or potential difference, is the energy transferred per unit charge between two points in a circuit.</p>
+<p>Its SI unit is the volt (V). A voltmeter is used to measure voltage.</p>
+
+<h3>6. Cells in Series and Parallel</h3>
+<p><b>Cells in series:</b> The cells are connected one after another. Their voltages add together when connected in the same direction.</p>
+<p><b>Cells in parallel:</b> The positive terminals are connected together and the negative terminals are connected together. For identical cells, the voltage is the same as that of one cell, while the arrangement can provide a longer operating time in suitable circuits.</p>
+
+<div class="note">Practical circuit activities should use safe, low-voltage cells under teacher supervision. Never experiment with household mains electricity.</div>
+
+  
+</div>
+
+<div class="unit" id="unit20">
+<h2>Unit 2: Resistors in Series and Parallel</h2>
+
+<h3>1. Meaning of Resistance</h3>
+<p>Resistance is the opposition a material or component offers to the flow of electric current.</p>
+<p>The SI unit of resistance is the ohm (Ω).</p>
+
+<h3>2. Resistors in Series</h3>
+<p>Resistors are connected in series when they are joined one after another along a single path.</p>
+<p>The same current flows through each resistor.</p>
+
+<p><b>Total resistance in series:</b></p>
+<p>R = R₁ + R₂ + R₃ + ...</p>
+
+<p><b>Example:</b> Two resistors of 2 Ω and 4 Ω are connected in series.</p>
+<p>R = 2 + 4</p>
+<p><b>Total resistance = 6 Ω</b></p>
+
+<h3>3. Resistors in Parallel</h3>
+<p>Resistors are connected in parallel when each resistor is connected across the same two points, creating separate paths for current.</p>
+<p>The voltage across each branch is the same.</p>
+
+<p><b>Total resistance in parallel:</b></p>
+<p>1/R = 1/R₁ + 1/R₂ + 1/R₃ + ...</p>
+
+<p>For two resistors:</p>
+<p>R = (R₁ × R₂) ÷ (R₁ + R₂)</p>
+
+<p><b>Example:</b> Two resistors of 6 Ω and 3 Ω are connected in parallel.</p>
+<p>R = (6 × 3) ÷ (6 + 3)</p>
+<p>R = 18 ÷ 9</p>
+<p><b>Total resistance = 2 Ω</b></p>
+
+<h3>4. Differences Between Series and Parallel Connections</h3>
+<table>
+<tr><th>Series</th><th>Parallel</th></tr>
+<tr><td>There is one main path for current.</td><td>There are multiple paths for current.</td></tr>
+<tr><td>The same current flows through each resistor.</td><td>Current divides among the branches.</td></tr>
+<tr><td>Total resistance is the sum of individual resistances.</td><td>Total resistance is less than the smallest individual resistance for ordinary positive resistors.</td></tr>
+<tr><td>A break can stop current throughout the circuit.</td><td>Other branches may continue working if one branch is broken.</td></tr>
+</table>
+
+  
+</div>
+
+<div class="unit" id="unit21">
+<h2>Unit 3: Household Wiring and Safety Devices</h2>
+
+<h3>1. Household Wiring</h3>
+<p>Household wiring is the system of electrical cables and components used to distribute electricity safely within a building.</p>
+
+<h3>2. Common Household Wiring Components</h3>
+<ul>
+<li>Live wire.</li>
+<li>Neutral wire.</li>
+<li>Earth wire.</li>
+<li>Switches.</li>
+<li>Fuses.</li>
+<li>Circuit breakers.</li>
+<li>Electrical sockets.</li>
+</ul>
+
+<h3>3. Functions of Important Safety Devices</h3>
+
+<p><b>A. Switch</b></p>
+<p>A switch opens or closes an electrical circuit, allowing a user to control the flow of current.</p>
+
+<p><b>B. Fuse</b></p>
+<p>A fuse is a safety device containing a material that melts and breaks the circuit when excessive current flows.</p>
+
+<p><b>C. Earth Wire</b></p>
+<p>The earth wire provides a safe path for fault current to flow to earth, helping reduce the risk of electric shock.</p>
+
+<p><b>D. Circuit Breaker</b></p>
+<p>A circuit breaker automatically disconnects a circuit when it detects an unsafe electrical condition such as excessive current.</p>
+
+<h3>4. Three-Pin Plug</h3>
+<p>A standard three-pin plug has three main connections:</p>
+<ul>
+<li>Live.</li>
+<li>Neutral.</li>
+<li>Earth.</li>
+</ul>
+<p>The earth connection provides an important safety function, while the live and neutral connections complete the electrical supply path.</p>
+
+<h3>5. Electrical Safety Rules</h3>
+<ul>
+<li>Never touch electrical equipment with wet hands.</li>
+<li>Keep electrical appliances away from water.</li>
+<li>Do not insert objects into sockets.</li>
+<li>Do not use damaged electrical cables.</li>
+<li>Do not overload sockets.</li>
+<li>Keep children away from exposed electrical connections.</li>
+<li>Switch off equipment when it is not in use.</li>
+<li>Report damaged wires and faulty appliances to a responsible adult.</li>
+<li>Allow qualified electricians to carry out household wiring and repairs.</li>
+</ul>
+
+<div class="note">Household electricity can cause serious injury or death. Pupils should not wire plugs, open sockets or work on mains electrical circuits. Practical demonstrations must be handled by a qualified adult using safe equipment.</div>
+
+
+</div>
+
+<!-- THEME 7 -->
+
+<div class="term" id="theme7">THEME 7: FORCES AT WORK</div>
+
+<div class="unit" id="unit22">
+<h2>Unit 1: Lever and Turning Forces</h2>
+
+<h3>1. Meaning of a Lever</h3>
+<p>A lever is a simple machine consisting of a rigid bar that turns around a fixed point called the fulcrum or pivot.</p>
+
+<h3>2. Main Parts of a Lever</h3>
+<ul>
+<li><b>Fulcrum:</b> The fixed point around which the lever turns.</li>
+<li><b>Effort:</b> The force applied to move or operate the lever.</li>
+<li><b>Load:</b> The object or resistance that the lever moves.</li>
+</ul>
+
+<h3>3. Classes of Levers</h3>
+
+<p><b>First-Class Lever</b></p>
+<p>The fulcrum is between the effort and the load.</p>
+<p>Examples: see-saw, scissors and pliers.</p>
+
+<p><b>Second-Class Lever</b></p>
+<p>The load is between the fulcrum and the effort.</p>
+<p>Examples: wheelbarrow, nutcracker and bottle opener.</p>
+
+<p><b>Third-Class Lever</b></p>
+<p>The effort is between the fulcrum and the load.</p>
+<p>Examples: shovel and the human forearm when lifting an object.</p>
+
+<h3>4. Comparison of the Three Classes</h3>
+<table>
+<tr><th>Class</th><th>Arrangement</th><th>Examples</th></tr>
+<tr><td>First class</td><td>Effort – Fulcrum – Load, or Load – Fulcrum – Effort</td><td>Scissors, see-saw</td></tr>
+<tr><td>Second class</td><td>Fulcrum – Load – Effort</td><td>Wheelbarrow, nutcracker</td></tr>
+<tr><td>Third class</td><td>Fulcrum – Effort – Load</td><td>Shovel, human forearm</td></tr>
+</table>
+
+<h3>5. Turning Forces</h3>
+<p>A turning force, also called a moment, is the turning effect produced by a force around a pivot.</p>
+<p><b>Moment = Force × Perpendicular Distance from Pivot</b></p>
+<p>SI unit: newton metre (Nm).</p>
+
+<h3>6. Uses of Levers</h3>
+<ul>
+<li>They can make work easier.</li>
+<li>They can multiply an applied force.</li>
+<li>They can change the direction of an applied force.</li>
+<li>They can increase the speed or distance of movement.</li>
+</ul>
+
+  
+</div>
+
+<div class="unit" id="unit23">
+<h2>Unit 2: Pressure</h2>
+
+<h3>1. Meaning of Pressure</h3>
+<p>Pressure is the force acting normally per unit area of a surface.</p>
+
+<p><b>Pressure = Force ÷ Area</b></p>
+
+<p>The SI unit of pressure is the pascal (Pa).</p>
+<p>One pascal is equal to one newton per square metre (1 Pa = 1 N/m²).</p>
+
+<h3>2. Relationship Between Force, Area and Pressure</h3>
+<ul>
+<li>For the same area, increasing force increases pressure.</li>
+<li>For the same force, increasing area decreases pressure.</li>
+<li>For the same force, decreasing area increases pressure.</li>
+</ul>
+
+<h3>3. Everyday Examples of Pressure</h3>
+<ul>
+<li>A sharp knife cuts more easily because its sharp edge has a small area.</li>
+<li>Wide tyres spread the weight of a vehicle over a larger area.</li>
+<li>A drawing pin has a pointed end that produces high pressure on a small area.</li>
+<li>Buildings and other structures exert pressure on the ground.</li>
+</ul>
+
+<h3>4. Worked Example</h3>
+<p>A force of 100 N acts on an area of 2 m². Calculate the pressure.</p>
+<p>Pressure = Force ÷ Area</p>
+<p>= 100 ÷ 2</p>
+<p><b>= 50 Pa</b></p>
+
+<h3>5. Atmospheric Pressure</h3>
+<p>Atmospheric pressure is the pressure exerted by the weight of air in the atmosphere.</p>
+<p>Normal atmospheric pressure at sea level is approximately:</p>
+<div class="note"><b>101,325 Pa or 101.3 kPa.</b></div>
+
+<h3>6. Instruments Used to Measure Pressure</h3>
+<ul>
+<li><b>Barometer:</b> Measures atmospheric pressure.</li>
+<li><b>Manometer:</b> Measures pressure of gases or pressure differences.</li>
+<li><b>Pressure gauge:</b> Measures the pressure of gases or liquids in systems.</li>
+</ul>
+  
+</div>
+
+<div class="unit" id="unit24">
+<h2>Unit 3: Energy, Work and Power</h2>
+
+<h3>1. Energy</h3>
+<p>Energy is the capacity to do work or cause change. Its SI unit is the joule (J).</p>
+
+<h3>2. Potential Energy</h3>
+<p>Potential energy is stored energy due to an object's position or condition.</p>
+<p>Gravitational potential energy is given by:</p>
+<p><b>PE = m × g × h</b></p>
+
+<ul>
+<li>m = mass in kilograms (kg)</li>
+<li>g = gravitational field strength in N/kg</li>
+<li>h = height in metres (m)</li>
+</ul>
+
+<h3>3. Kinetic Energy</h3>
+<p>Kinetic energy is the energy an object possesses because of its motion.</p>
+<p><b>KE = ½ × m × v²</b></p>
+
+<ul>
+<li>m = mass in kilograms (kg)</li>
+<li>v = speed in metres per second (m/s)</li>
+</ul>
+
+<h3>4. Work Done</h3>
+<p>Work is done when a force causes movement through a distance in the direction of the force.</p>
+<p><b>Work = Force × Distance</b></p>
+<p>W = F × d</p>
+
+<h3>5. Power</h3>
+<p>Power is the rate at which work is done or energy is transferred.</p>
+<p><b>Power = Work Done ÷ Time Taken</b></p>
+<p>P = W ÷ t</p>
+
+<h3>6. Important Formulae</h3>
+<table>
+<tr><th>Quantity</th><th>Formula</th><th>SI Unit</th></tr>
+<tr><td>Potential Energy</td><td>PE = mgh</td><td>Joule (J)</td></tr>
+<tr><td>Kinetic Energy</td><td>KE = ½mv²</td><td>Joule (J)</td></tr>
+<tr><td>Work</td><td>W = Fd</td><td>Joule (J)</td></tr>
+<tr><td>Force</td><td>F = W/d</td><td>Newton (N)</td></tr>
+<tr><td>Distance</td><td>d = W/F</td><td>Metre (m)</td></tr>
+<tr><td>Power</td><td>P = W/t</td><td>Watt (W)</td></tr>
+<tr><td>Time</td><td>t = W/P</td><td>Second (s)</td></tr>
+</table>
+
+<h3>7. Worked Examples</h3>
+
+<p><b>Example 1: Potential Energy</b></p>
+<p>A 2 kg object is raised to a height of 5 m. Calculate its potential energy. Take g = 10 N/kg.</p>
+<p>PE = mgh</p>
+<p>= 2 × 10 × 5</p>
+<p><b>= 100 J</b></p>
+
+<p><b>Example 2: Kinetic Energy</b></p>
+<p>A 4 kg object moves at 3 m/s. Calculate its kinetic energy.</p>
+<p>KE = ½mv²</p>
+<p>= ½ × 4 × 3²</p>
+<p>= 2 × 9</p>
+<p><b>= 18 J</b></p>
+
+<p><b>Example 3: Work Done</b></p>
+<p>A force of 20 N moves an object through 6 m. Calculate the work done.</p>
+<p>W = F × d</p>
+<p>= 20 × 6</p>
+<p><b>= 120 J</b></p>
+
+<p><b>Example 4: Power</b></p>
+<p>A machine does 600 J of work in 20 seconds. Calculate its power.</p>
+<p>P = W ÷ t</p>
+<p>= 600 ÷ 20</p>
+<p><b>= 30 W</b></p>
+
+</div>
+
+<!-- THEME 8 -->
+
+<div class="term" id="theme8">THEME 8: MAGNETISM</div>
+
+<div class="unit" id="unit25">
+<h2>Unit 1: Magnets and Magnetic Fields</h2>
+
+<h3>1. Meaning of a Magnet</h3>
+<p>A magnet is an object or material that produces a magnetic field and attracts certain materials, especially iron and steel.</p>
+
+<h3>2. Meaning of a Magnetic Field</h3>
+<p>A magnetic field is the region around a magnet or magnetic material where magnetic forces can be experienced.</p>
+
+<h3>3. Poles of a Magnet</h3>
+<p>A magnet has two poles:</p>
+<ul>
+<li>North pole.</li>
+<li>South pole.</li>
+</ul>
+
+<h3>4. Behaviour of Magnetic Poles</h3>
+<ul>
+<li>Unlike poles attract each other.</li>
+<li>Like poles repel each other.</li>
+</ul>
+
+<h3>5. Freely Suspended Magnet</h3>
+<p>A freely suspended magnet comes to rest approximately in the north-south direction because it aligns with Earth's magnetic field.</p>
+
+<h3>6. Magnetic Field Patterns</h3>
+<p>Magnetic field lines are used to represent the direction and pattern of a magnetic field.</p>
+<ul>
+<li>Outside a bar magnet, field lines are conventionally shown moving from the north pole towards the south pole.</li>
+<li>Field lines are closer together where the magnetic field is stronger.</li>
+<li>Magnetic field lines do not cross one another.</li>
+</ul>
+
+<h3>7. Uses of Magnets</h3>
+<ul>
+<li>In compasses.</li>
+<li>In electric motors.</li>
+<li>In loudspeakers.</li>
+<li>In some door catches.</li>
+<li>In magnetic separation of materials.</li>
+</ul>
+
+<div class="note">A compass needle is a small magnet. It aligns approximately with Earth's magnetic field and can help indicate direction.</div>
+
+</div>
+
+<div class="unit" id="unit26">
+<h2>Unit 2: Properties of Magnets and Making of Magnets</h2>
+
+<h3>1. Properties of Magnets</h3>
+<ul>
+<li>A magnet attracts magnetic materials such as iron and steel.</li>
+<li>Every magnet has a north and a south pole.</li>
+<li>Like poles repel each other.</li>
+<li>Unlike poles attract each other.</li>
+<li>Magnetic force can act without direct contact.</li>
+<li>Magnetic force is generally strongest near the poles.</li>
+<li>A freely suspended magnet aligns approximately in a north-south direction.</li>
+</ul>
+
+<h3>2. Magnetic and Non-Magnetic Materials</h3>
+<table>
+<tr><th>Magnetic Materials</th><th>Generally Non-Magnetic Materials</th></tr>
+<tr><td>Iron</td><td>Wood</td></tr>
+<tr><td>Steel</td><td>Plastic</td></tr>
+<tr><td>Nickel</td><td>Glass</td></tr>
+<tr><td>Cobalt</td><td>Paper</td></tr>
+</table>
+
+<h3>3. Making Magnets</h3>
+<p>Materials can be magnetised by different methods. These include:</p>
+<ul>
+<li><b>Stroking method:</b> A magnetic material can become magnetised through a suitable stroking process using a magnet.</li>
+<li><b>Electrical method:</b> A magnetic field produced by an electric current can magnetise suitable materials.</li>
+<li><b>Induction:</b> A magnetic material can become magnetised when placed in a magnetic field.</li>
+</ul>
+
+<h3>4. Temporary and Permanent Magnets</h3>
+<table>
+<tr><th>Temporary Magnets</th><th>Permanent Magnets</th></tr>
+<tr><td>Lose much of their magnetism when the magnetising field is removed.</td><td>Retain their magnetism for a long time.</td></tr>
+<tr><td>Often made from soft magnetic materials.</td><td>Often made from hard magnetic materials.</td></tr>
+<tr><td>Used where magnetism needs to be switched on and off.</td><td>Used where lasting magnetism is required.</td></tr>
+</table>
+
+<h3>5. Uses of Magnets</h3>
+<ul>
+<li>Picking up and holding suitable metal objects.</li>
+<li>Operating compasses.</li>
+<li>Producing sound in loudspeakers.</li>
+<li>Operating electric motors and generators.</li>
+<li>Holding objects in some magnetic fasteners.</li>
+</ul>
+
+</div>
+
+<!-- THEME 9 -->
+
+<div class="term" id="theme9">THEME 9: CALCULATIONS ON SIMPLE MACHINES</div>
+
+<div class="unit" id="unit27">
+<h2>Unit 1: Simple Machines and Their Calculations</h2>
+
+<h3>1. Meaning of a Simple Machine</h3>
+<p>A simple machine is a device that makes work easier by changing the size or direction of a force or the distance through which a force acts.</p>
+
+<h3>2. Examples of Simple Machines</h3>
+<ul>
+<li>Lever.</li>
+<li>Pulley.</li>
+<li>Wheel and axle.</li>
+<li>Inclined plane.</li>
+<li>Wedge.</li>
+<li>Screw.</li>
+</ul>
+
+<h3>3. Important Terms</h3>
+<p><b>Effort:</b> The force applied to operate a machine.</p>
+<p><b>Load:</b> The resistance or weight moved by the machine.</p>
+<p><b>Mechanical Advantage (MA):</b> The ratio of the load to the effort.</p>
+<p><b>Velocity Ratio (VR):</b> The ratio of the distance moved by the effort to the distance moved by the load.</p>
+<p><b>Efficiency:</b> The percentage of input work transferred into useful output work.</p>
+
+<h3>4. Formulae</h3>
+
+<p><b>Mechanical Advantage:</b></p>
+<p>MA = Load ÷ Effort</p>
+
+<p><b>Velocity Ratio:</b></p>
+<p>VR = Distance moved by effort ÷ Distance moved by load</p>
+
+<p><b>Efficiency:</b></p>
+<p>Efficiency = (MA ÷ VR) × 100%</p>
+
+<h3>5. Worked Examples</h3>
+
+<p><b>Example 1: Mechanical Advantage</b></p>
+<p>A machine lifts a load of 200 N using an effort of 50 N. Calculate its mechanical advantage.</p>
+<p>MA = Load ÷ Effort</p>
+<p>= 200 ÷ 50</p>
+<p><b>= 4</b></p>
+
+<p><b>Example 2: Velocity Ratio</b></p>
+<p>The effort moves 4 m while the load moves 1 m. Calculate the velocity ratio.</p>
+<p>VR = Distance moved by effort ÷ Distance moved by load</p>
+<p>= 4 ÷ 1</p>
+<p><b>= 4</b></p>
+
+<p><b>Example 3: Efficiency</b></p>
+<p>A machine has a mechanical advantage of 3 and a velocity ratio of 4. Calculate its efficiency.</p>
+<p>Efficiency = (MA ÷ VR) × 100%</p>
+<p>= (3 ÷ 4) × 100%</p>
+<p><b>= 75%</b></p>
+
+<h3>6. Important Facts About Machines</h3>
+<ul>
+<li>Machines make work easier but do not create energy.</li>
+<li>Some machines multiply force.</li>
+<li>Some machines change the direction of an applied force.</li>
+<li>Friction and other energy losses reduce efficiency.</li>
+<li>For an ordinary real machine, efficiency is usually less than 100%.</li>
+</ul>
+
+</div>
+
+<!-- THEME 10 -->
+
+<div class="term" id="theme10">THEME 10: SEXUAL AND REPRODUCTIVE HEALTH</div>
+
+<div class="unit" id="unit28">
+<h2>Unit 1: Accessing Prenatal and Antenatal Services</h2>
+
+<h3>1. Meaning of Prenatal Care</h3>
+<p>Prenatal care refers to healthcare and support provided during pregnancy to help protect the health of the mother and developing baby.</p>
+
+<h3>2. Meaning of Antenatal Care</h3>
+<p>Antenatal care is the regular healthcare a pregnant woman receives from qualified health workers during pregnancy.</p>
+
+<h3>3. Meaning of Postnatal Care</h3>
+<p>Postnatal care is the healthcare and support given to the mother and baby after childbirth.</p>
+
+<h3>4. Services Available to Expectant Mothers</h3>
+<ul>
+<li>Regular health checks.</li>
+<li>Monitoring the health and development of the baby.</li>
+<li>Health education and counselling.</li>
+<li>Advice on nutrition and healthy living.</li>
+<li>Immunisation and preventive care where recommended.</li>
+<li>Identification and management of pregnancy-related health problems.</li>
+<li>Preparation for childbirth and newborn care.</li>
+</ul>
+
+<h3>5. Importance of Prenatal and Antenatal Care</h3>
+<ul>
+<li>Helps monitor the health of the mother and baby.</li>
+<li>Allows health workers to identify possible problems early.</li>
+<li>Provides guidance on nutrition and healthy habits.</li>
+<li>Helps prepare families for childbirth.</li>
+<li>Provides information about safe delivery and newborn care.</li>
+</ul>
+
+<h3>6. Responsibilities of Mothers and Fathers</h3>
+<p>Both parents have important responsibilities in supporting the health and development of a child.</p>
+
+<table>
+<tr><th>Mother's Responsibilities</th><th>Father's Responsibilities</th></tr>
+<tr><td>Attend recommended health appointments.</td><td>Support attendance at health appointments.</td></tr>
+<tr><td>Follow professional health advice.</td><td>Help provide necessary family support.</td></tr>
+<tr><td>Participate in newborn care.</td><td>Participate in newborn care.</td></tr>
+<tr><td>Seek medical attention when needed.</td><td>Help create a safe and supportive home.</td></tr>
+</table>
+
+<h3>7. Needs of a Newborn Baby</h3>
+<ul>
+<li>Love and care.</li>
+<li>Breast milk or appropriate feeding support.</li>
+<li>Warmth and protection.</li>
+<li>Clean surroundings.</li>
+<li>Safe sleeping arrangements.</li>
+<li>Regular health checks.</li>
+<li>Immunisation according to the recommended schedule.</li>
+</ul>
+
+<h3>8. Immunisation</h3>
+<p>Immunisation is the process of protecting a person against certain infectious diseases, usually through vaccination.</p>
+
+<p>Vaccines help the body's immune system recognise and fight specific disease-causing organisms.</p>
+
+<h3>9. Importance of Immunisation</h3>
+<ul>
+<li>Protects children against serious infectious diseases.</li>
+<li>Reduces the spread of preventable diseases.</li>
+<li>Helps protect vulnerable members of the community.</li>
+<li>Reduces illness and complications.</li>
+</ul>
+
+<h3>10. Staying Healthy During Pregnancy</h3>
+<ul>
+<li>Attend antenatal appointments.</li>
+<li>Eat a balanced diet as advised by a health professional.</li>
+<li>Drink safe water.</li>
+<li>Get adequate rest.</li>
+<li>Follow professional advice on medicines and supplements.</li>
+<li>Avoid harmful substances.</li>
+<li>Seek medical attention when unwell.</li>
+</ul>
+
+<div class="note">Vaccination schedules and pregnancy-related advice should come from qualified health workers and current national health guidance. Parents should not delay seeking professional care when a mother or newborn is unwell.</div>
+
+</div>
+
+<div class="unit" id="unit29">
+<h2>Unit 2: Gender-Based Violence (GBV)</h2>
+
+<h3>1. Meaning of Gender-Based Violence</h3>
+<p>Gender-based violence (GBV) refers to harmful acts directed at a person because of their gender or acts that disproportionately affect people of a particular gender.</p>
+
+<h3>2. Examples of Gender-Based Violence</h3>
+<ul>
+<li>Physical abuse.</li>
+<li>Emotional or psychological abuse.</li>
+<li>Sexual violence.</li>
+<li>Threats and intimidation.</li>
+<li>Forced marriage.</li>
+<li>Economic abuse or controlling access to resources.</li>
+<li>Harassment and harmful discrimination.</li>
+</ul>
+
+<h3>3. Causes and Contributing Factors</h3>
+<ul>
+<li>Gender inequality.</li>
+<li>Abuse of power.</li>
+<li>Discrimination and harmful stereotypes.</li>
+<li>Social attitudes that excuse violence.</li>
+<li>Economic dependence and lack of support.</li>
+<li>Weak protection systems and lack of accountability.</li>
+</ul>
+
+<h3>4. Possible Signs That Someone May Be Affected</h3>
+<p>There is no single sign that proves someone is experiencing abuse. However, some possible warning signs include:</p>
+<ul>
+<li>Sudden fearfulness or withdrawal.</li>
+<li>Unexplained changes in behaviour.</li>
+<li>Being controlled or threatened by another person.</li>
+<li>Repeated absence from school or usual activities.</li>
+<li>Expressing fear about a particular person or situation.</li>
+</ul>
+
+<h3>5. Effects of Gender-Based Violence</h3>
+<ul>
+<li>Physical and emotional harm.</li>
+<li>Fear, anxiety and loss of confidence.</li>
+<li>Disruption of education.</li>
+<li>Family and community difficulties.</li>
+<li>Social isolation.</li>
+<li>Long-term effects on wellbeing.</li>
+</ul>
+
+<h3>6. Preventing Gender-Based Violence</h3>
+<ul>
+<li>Promote equality and respect for everyone.</li>
+<li>Teach children about their rights and personal boundaries.</li>
+<li>Challenge bullying, harassment and discrimination.</li>
+<li>Encourage reporting and responsible intervention.</li>
+<li>Support survivors without blaming or shaming them.</li>
+<li>Strengthen community protection and accountability.</li>
+</ul>
+
+<h3>7. Getting Help</h3>
+<p>Anyone experiencing or witnessing abuse should seek support from a trusted adult, teacher, health worker or appropriate child-protection service. In Sierra Leone, the Family Support Unit of the Sierra Leone Police is one of the recognised services for reporting and addressing abuse involving children and families.</p>
+
+<div class="note">A person affected by violence is not responsible for the abuse committed against them. They deserve safety, respect and support.</div>
+
+<h3>Revision Questions</h3>
+<ol>
+<li>Define gender-based violence.</li>
+<li>Give five examples of GBV.</li>
+<li>State four factors that contribute to GBV.</li>
+<li>List four possible signs that someone may need support.</li>
+<li>Explain four effects of GBV.</li>
+<li>State five ways of preventing gender-based violence.</li>
+</ol>
+</div>
+
+< class="unit" id="unit30">
+<h2>Unit 3: Sexual Harassment and Assault</h2>
+
+<h3>1. Meaning of Sexual Harassment</h3>
+<p>Sexual harassment is unwanted sexual behaviour, comments, requests or attention that makes another person feel uncomfortable, threatened or unsafe.</p>
+
+<h3>2. Meaning of Sexual Assault</h3>
+<p>Sexual assault refers to sexual contact or behaviour imposed on someone without their consent. It is a serious violation of a person's rights and safety.</p>
+
+<h3>3. Examples of Sexual Harassment</h3>
+<ul>
+<li>Unwanted sexual comments or remarks.</li>
+<li>Repeated unwanted requests for sexual attention.</li>
+<li>Sending unwanted sexual messages or images.</li>
+<li>Unwanted touching or invasion of personal boundaries.</li>
+<li>Threatening or pressuring someone for sexual attention.</li>
+<li>Using authority or influence to demand unwanted sexual attention.</li>
+</ul>
+
+<h3>4. Examples of Sexual Assault</h3>
+<p>Sexual assault includes unwanted sexual touching and other sexual acts carried out without consent. Any sexual activity involving force, threats, coercion or a person who cannot legally or freely consent is a serious safeguarding concern.</p>
+
+<h3>5. Effects of Sexual Harassment and Assault</h3>
+<ul>
+<li>Fear and emotional distress.</li>
+<li>Loss of confidence.</li>
+<li>Difficulty concentrating on schoolwork.</li>
+<li>Withdrawal from friends and activities.</li>
+<li>Physical and psychological harm.</li>
+<li>Loss of trust in other people.</li>
+</ul>
+
+<h3>6. Prevention and Personal Safety</h3>
+<ul>
+<li>Respect other people's personal boundaries.</li>
+<li>Understand that everyone has the right to say no to unwanted behaviour.</li>
+<li>Do not pressure, threaten or intimidate another person.</li>
+<li>Speak to a trusted adult when behaviour makes you feel unsafe.</li>
+<li>Report harassment or abuse through appropriate school or protection channels.</li>
+<li>Promote safe and respectful school environments.</li>
+</ul>
+
+<h3>7. What to Do When Someone Reports Abuse</h3>
+<ul>
+<li>Listen calmly and take the person seriously.</li>
+<li>Do not blame or shame them.</li>
+<li>Do not pressure them to repeat their experience unnecessarily.</li>
+<li>Help them reach a trusted adult or qualified professional.</li>
+<li>Follow appropriate safeguarding and reporting procedures.</li>
+<li>Do not promise secrecy when someone's safety may be at risk.</li>
+</ul>
+</div>
+<div class="unit">
+  
+<h3>Important Formulae</h3>
+<table>
+<tr><th>Topic</th><th>Formula</th></tr>
+<tr><td>Pressure</td><td>P = F/A</td></tr>
+<tr><td>Work</td><td>W = F × d</td></tr>
+<tr><td>Power</td><td>P = W/t</td></tr>
+<tr><td>Force</td><td>F = W/d</td></tr>
+<tr><td>Potential Energy</td><td>PE = mgh</td></tr>
+<tr><td>Kinetic Energy</td><td>KE = ½mv²</td></tr>
+<tr><td>Mechanical Advantage</td><td>MA = Load/Effort</td></tr>
+<tr><td>Velocity Ratio</td><td>VR = Distance moved by effort/Distance moved by load</td></tr>
+<tr><td>Efficiency</td><td>Efficiency = (MA/VR) × 100%</td></tr>
+<tr><td>Moment</td><td>Moment = Force × Perpendicular distance</td></tr>
+</table>
+
+<div class="note"><b>Study Advice:</b> Understand the meaning of scientific terms, learn the formulae, practise calculations and draw labelled diagrams. Do not simply memorise answers without understanding the concepts.</div>
+</div>
+
+</div>
+
+<footer>
+  <strong>UCESS ACADEMY</strong>
+  <p>JSS 3 Integrated Science</p>
+  <p>Great minds. Different fields. One Academy.</p>
+  <p>© 2026 Ucess Academy. All rights reserved.</p>
+</footer>
+
+<a href="#top" class="top">↑ Back to Top</a>
+
+</body>
+</html>
