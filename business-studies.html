@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b50">
+
+<title>Ucess Academy | Subject</title>
+
+<style>
+:root {
+  --navy: #102b50;
+  --navy-dark: #091a33;
+  --gold: #f4b400;
+  --bg: #f4f6fa;
+  --white: #ffffff;
+  --text: #102b50;
+  --muted: #52627a;
+  --border: #d5dce6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 25px 18px;
+  text-align: center;
+  border-bottom: 5px solid var(--gold);
+}
+
+header h1 {
+  font-size: 25px;
+  margin-bottom: 7px;
+}
+
+header p {
+  font-size: 13px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.back-button {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.subject-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.subject-heading h2 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.subject-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.class-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 17px;
+}
+
+.class-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 25px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.06);
+  text-decoration: none;
+  color: var(--navy);
+  transition: .2s;
+}
+
+.class-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+}
+
+.class-card h3 {
+  font-size: 21px;
+}
+
+.class-card p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.class-icon {
+  font-size: 32px;
+}
+
+.arrow {
+  font-size: 23px;
+  color: var(--gold);
+}
+
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>UCESS ACADEMY</h1>
+  <p>Great minds. Different fields. One Academy.</p>
+</header>
+
+<main class="container">
+
+  <a href="dashboard.html" class="back-button">
+    ← Back to Dashboard
+  </a>
+
+  <div class="subject-heading">
+    <h2 id="subjectName">Subject</h2>
+    <p>Select your class to access learning materials.</p>
+  </div>
+
+<section class="class-list">
+
+  <!-- JSS 1 -->
+  <a href="jss1 business.html" class="class-card">
+    <div>
+      <h3>JSS 1</h3>
+      <p>Junior Secondary School 1</p>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+
+  <!-- JSS 2 -->
+  <a href="jss2 business.html" class="class-card">
+    <div>
+      <h3>JSS 2</h3>
+      <p>Junior Secondary School 2</p>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+
+  <!-- JSS 3 -->
+  <a href="jss3 business.html" class="class-card">
+    <div>
+      <h3>JSS 3</h3>
+      <p>Junior Secondary School 3</p>
+    </div>
+    <span class="arrow">›</span>
+  </a>
+  
+    <a href="calculations.html" class="class-card">
+    <div>
+      <h3>EXPLANATIONS OF SOME CALCULATIONS TOPICS</h3>
+      <p>Explanations of Some Calculation Topics </p>
+      <span class="arrow">›</span>
+    </div>
+      
+</section>
+
+</main>
+
+<footer>
+  Ucess Academy © 2026. All Rights Reserved.
+</footer>
+
+<script>
+
+// Get subject name from the page URL
+const params = new URLSearchParams(window.location.search);
+
+const subject = params.get("subject") || "Subject";
+
+document.getElementById("subjectName").textContent = subject;
+
+// Open the selected class
+function openClass(classLevel) {
+
+  const page = "topics.html?subject="
+    + encodeURIComponent(subject)
+    + "&class="
+    + encodeURIComponent(classLevel);
+
+  window.location.href = page;
+
+}
+
+</script>
+
+</body>
+</html>
