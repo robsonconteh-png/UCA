@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -144,6 +143,17 @@ header p {
   max-height: 440px;
 }
 
+.video-status {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #b42318;
+  display: none;
+}
+
+.video-status.visible {
+  display: block;
+}
+
 footer {
   background: var(--navy-dark);
   color: white;
@@ -181,7 +191,7 @@ footer p {
 <main class="container">
 
   <a href="index.html" class="back-link">
-    ← Back to Calculation Topics
+    &larr; Back to Calculation Topics
   </a>
 
   <section class="intro">
@@ -216,16 +226,13 @@ footer p {
     </p>
 
     <div class="video-container">
-
-      <video controls preload="metadata" playsinline>
-        <source
-          src="Identify%20the%20account%20involved.mp4"
-          type="video/mp4">
-
+      <video controls preload="metadata" playsinline poster="videos/step-1-poster.jpg">
+        <source src="videos/step-1-accounts.mp4" type="video/mp4">
+        <source src="Identify%20the%20account%20involved.mp4" type="video/mp4">
         Your browser does not support video playback.
       </video>
-
     </div>
+    <p class="video-status" role="alert"></p>
 
   </section>
 
@@ -252,16 +259,13 @@ footer p {
     </p>
 
     <div class="video-container">
-
-      <video controls preload="metadata" playsinline>
-        <source
-          src="Identify%20who%20receives%20and%20gives.mp4"
-          type="video/mp4">
-
+      <video controls preload="metadata" playsinline poster="videos/step-2-poster.jpg">
+        <source src="videos/step-2-receiver-giver.mp4" type="video/mp4">
+        <source src="Identify%20who%20receives%20and%20gives.mp4" type="video/mp4">
         Your browser does not support video playback.
       </video>
-
     </div>
+    <p class="video-status" role="alert"></p>
 
   </section>
 
@@ -275,9 +279,44 @@ footer p {
 
   <p>JSS 3 Business Studies</p>
 
-  <p>© 2026 Ucess Academy. All rights reserved.</p>
+  <p>&copy; 2026 Ucess Academy. All rights reserved.</p>
 
 </footer>
+
+<script>
+document.querySelectorAll('.step-card').forEach((card, index) => {
+  const video = card.querySelector('video');
+  const status = card.querySelector('.video-status');
+  if (!video || !status) return;
+
+  const sources = Array.from(video.querySelectorAll('source'));
+  let sourceIndex = 0;
+
+  video.addEventListener('error', () => {
+    sourceIndex += 1;
+    if (sourceIndex < sources.length) {
+      video.src = sources[sourceIndex].getAttribute('src');
+      video.load();
+      return;
+    }
+
+    const code = video.error ? video.error.code : 0;
+    const messages = {
+      1: 'Video loading was aborted.',
+      2: 'Network error while loading the video file.',
+      3: 'Video decoding failed. Re-encode with H.264 video and AAC audio.',
+      4: 'Video file not found or format not supported by this browser.'
+    };
+    status.textContent = `Step ${index + 1} video: ${messages[code] || 'Unable to play video.'}`;
+    status.classList.add('visible');
+  });
+
+  video.addEventListener('loadedmetadata', () => {
+    status.textContent = '';
+    status.classList.remove('visible');
+  });
+});
+</script>
 
 </body>
 </html>
